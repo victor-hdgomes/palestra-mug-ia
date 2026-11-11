@@ -6,7 +6,7 @@ Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, q
 Evento: **Data & AI in Practice**, MongoDB User Group Brasília.
 Sábado, 28 de novembro de 2026, das 09:00 às 12:00, Faculdade CCI.
 Palestrantes: Victor Gomes (PowerComm) e Filipe Neves (Zetti), com **MQL vs SQL**.
-30 slides, previstos para 30 a 40 minutos.
+29 slides, previstos para 30 a 40 minutos.
 
 ## O que tem aqui
 
@@ -19,7 +19,7 @@ palestra-mug-ia/
 │   ├── design-kit/           prints do Design Kit
 │   └── co-speaker/           prints do deck do Filipe
 └── site/
-    ├── index.html            os 30 slides
+    ├── index.html            os 29 slides
     ├── styles.css            sistema visual, tela cheia
     ├── deck.js               navegação e transições
     ├── raffle.js             sorteio ao vivo
@@ -61,12 +61,12 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 
 | Slides | Bloco | O fio |
 |---|---|---|
-| 1 a 4 | Abertura | Capa, quem fala, código de conduta do evento, mapa das quatro portas |
-| 5 a 10 | **01 No processo seletivo** | As dez etapas que passaram a cair, a prova da Meta com IA do lado, a regra que não mudou (pensar antes de fazer) e seu relato de Google, Spotify e Mobil |
-| 11 a 15 | **02 No organograma** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
-| 16 a 20 | **03 Na planilha** | A conta da diretoria, OKR e KPI com IA dentro, grupo de controle e experimento, RevOps |
-| 21 a 26 | **04 No que ainda não se mede** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, gêmeo digital e produto que reage ao contexto |
-| 27 a 30 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
+| 1 a 3 | Abertura | Capa, quem fala, mapa das quatro áreas |
+| 4 a 9 | **01 Recrutamento e seleção** | As dez etapas que passaram a cair, a prova da Meta com IA do lado, a regra que não mudou (pensar antes de fazer) e seu relato de Google, Spotify e Mobil |
+| 10 a 14 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
+| 15 a 19 | **03 Produto e receita** | A conta da diretoria, OKR e KPI com IA dentro, grupo de controle e experimento, RevOps |
+| 20 a 25 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, gêmeo digital e produto que reage ao contexto |
+| 26 a 29 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
 
 A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 22 fecha o ciclo em voz alta: a linha de teste da tabela é a etapa 8 da lista do bloco 01, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
 
@@ -105,8 +105,8 @@ Ainda cabe, se você quiser e sobrar tempo: slide de chamada para palestrantes, 
 
 ## O que falta você preencher
 
-1. **Slide 10**, Google, Spotify e Mobil: em que etapa o assunto IA apareceu, a pergunta e o que você entendeu que queriam ouvir. É o coração do bloco 01.
-2. **Slide 26**, caso da sua empresa: uso por faixa de horário, o que mudou na mensagem e o efeito medido. É o único número primário da palestra. No mesmo slide, o evento da FIAP Rio já está preenchido como meetup Sports Tech, falta conferir a data e o que foi demonstrado.
+1. **Slide 9**, Google, Spotify e Mobil: em que etapa o assunto IA apareceu, a pergunta e o que você entendeu que queriam ouvir. É o coração do bloco 01.
+2. **Slide 25**, caso da sua empresa: uso por faixa de horário, o que mudou na mensagem e o efeito medido. É o único número primário da palestra. No mesmo slide, o evento da FIAP Rio já está preenchido como meetup Sports Tech, falta conferir a data e o que foi demonstrado.
 Seus contatos já estão no deck: foto no avatar da capa e do encerramento, **linkedin.com/in/victor-hdgomes** e **instagram.com/victorgomes.02** no slide 2 e no fecho, e um QR do LinkedIn ao lado do QR da MUG no último slide. Só esses dois canais, como você pediu.
 
 Os QR codes já estão prontos e não dependem de internet no dia.
