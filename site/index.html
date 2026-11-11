@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Gothic&family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
 
@@ -380,40 +380,31 @@
     <div data-anim>
       <h3 class="mini">MCP</h3>
       <p class="lead">Virou a tomada padrão entre agente e sistema. Ao padronizar a borda, a empresa passa a <b>medir a borda</b>: qual ferramenta foi chamada, com qual argumento, quanto custou.</p>
-      <div class="stats stats--stack">
-        <div class="stat"><b>41%</b><small>das organizações pesquisadas já rodam MCP em produção, numa amostra de 300 líderes técnicos</small></div>
-        <div class="stat"><b>43%</b><small>dos servidores MCP testados tinham injeção de comando. Retorno de ferramenta é dado, nunca instrução.</small></div>
-      </div>
+      <p class="lead">E a borda padronizada também vira porta de entrada. Tudo que volta de uma ferramenta é <b>dado</b>, nunca instrução.</p>
     </div>
     <div data-anim>
       <h3 class="mini">Banco vetorial</h3>
       <p class="lead">Quando a busca semântica erra em produção, o modelo recebeu o documento errado e escreveu algo convincente em cima dele. O sintoma parece alucinação, a causa é a busca.</p>
-      <div class="stats stats--stack">
-        <div class="stat stat--accent"><b>mais de 41%</b><small>de ganho de acurácia na recuperação usando busca híbrida, somando vetor denso, esparso e texto completo</small></div>
-      </div>
-      <p class="pull">Meça a busca separado da geração. São dois bugs diferentes.</p>
+      <p class="lead lead--accent">Meça a busca separado da geração. São <b>dois bugs diferentes</b>, e tratar como um só faz você trocar de modelo quando o problema estava no índice.</p>
     </div>
   </div>
 </section>
 
 <!-- 23 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="expand">
-  <h2 data-anim>Duas apostas que dão visibilidade a quem propõe</h2>
+  <h2 data-anim>Parar de vender acesso e passar a vender trabalho feito</h2>
   <div class="split split--wide">
     <div data-anim>
-      <h3 class="mini">Gêmeo digital</h3>
-      <p class="lead">Modelo vivo de algo real, alimentado por telemetria contínua, feito para responder "e se" sem encostar no original. É a mesma ideia do dataset de avaliação, aplicada a uma fábrica ou a uma operação inteira.</p>
-      <p class="lead">Fábrica nenhuma troca a linha de produção rodando. Em software a gente troca modelo em produção e chama de deploy.</p>
-      <p class="src">Mercado global estimado entre 26 e 44 bilhões de dólares em 2026, conforme a consultoria. A diferença de 70% entre elas é definição de mercado, não bola de cristal.</p>
-      <p class="src">Estive no meetup <b>FIAP Rio, Sports Tech</b>, sobre como dados e IA estão transformando o futuro do esporte. <span class="todo">[confira a data e acrescente o que foi demonstrado]</span></p>
+      <p class="lead">O SaaS clássico cobra por acesso: licença, assento, plano. Quem paga ganha o direito de usar, e extrair valor vira problema do cliente.</p>
+      <p class="lead">Com IA dá para cobrar por trabalho entregue. A métrica sai de login e vai para <b>tarefa concluída</b>, e isso muda o roadmap inteiro: o onboarding deixa de ser um tour e passa a ser o primeiro resultado entregue.</p>
+      <p class="lead lead--accent">O primeiro passo é barato e dá para fazer esta semana: o produto reagir ao contexto de quem chegou. A saudação do Claude muda conforme a hora do dia.</p>
     </div>
     <div class="card card--accent" data-anim>
-      <h3>Produto que reage ao contexto</h3>
-      <p>Sai de cobrar por acesso e passa a cobrar por trabalho entregue. A métrica sai de login e vai para tarefa concluída.</p>
-      <p>O primeiro passo é barato: a saudação do Claude muda conforme a hora do dia.</p>
-      <p class="todo">[uso por faixa de horário na minha empresa: pico, vale, amostra e período]</p>
-      <p class="todo">[o que mudou na mensagem e o efeito medido, com base de comparação]</p>
-      <p class="src">Único número primário da palestra.</p>
+      <h3>O caso da minha empresa</h3>
+      <p class="todo">[uso por faixa de horário: pico, vale, amostra e período]</p>
+      <p class="todo">[o que mudou na mensagem]</p>
+      <p class="todo">[o efeito medido, com base de comparação]</p>
+      <p class="src">Único número primário da palestra. É o que diferencia ela de um apanhado de relatório de terceiro.</p>
     </div>
   </div>
 </section>
@@ -541,6 +532,31 @@
   </div>
 </section>
 
+<!-- bônus -->
+<section class="slide slide--bonus" data-kind="content" data-bg="slate" data-tr="expand">
+  <p class="bonus__tag" data-anim>Bônus, se sobrar tempo</p>
+  <h2 data-anim>Gêmeo digital</h2>
+  <div class="split split--wide">
+    <div data-anim>
+      <p class="lead">Um modelo vivo de algo real, alimentado por telemetria contínua, feito para responder <b>"e se"</b> sem encostar no original. Fábrica nenhuma troca a linha de produção rodando. Em software a gente troca o modelo em produção e chama de deploy.</p>
+      <p class="lead lead--accent">É a mesma ideia do dataset de avaliação, só que aplicada a uma fábrica, a uma loja ou a uma operação inteira: um lugar para errar barato.</p>
+      <p class="src">Estive no meetup <b>FIAP Rio, Sports Tech</b>, sobre como dados e IA estão transformando o futuro do esporte. <span class="todo">[confira a data e acrescente o que foi demonstrado]</span></p>
+    </div>
+    <div data-anim>
+      <table class="tbl tbl--compact">
+        <thead><tr><th></th><th>Gêmeo digital</th><th>Óculos de imersão</th></tr></thead>
+        <tbody>
+          <tr><td>O que é</td><td>Modelo de dados vivo</td><td>Camada de apresentação</td></tr>
+          <tr><td>Alimentado por</td><td>Telemetria do original, contínua</td><td>Cena renderizada</td></tr>
+          <tr><td>Responde</td><td>E se eu mudar isto?</td><td>Como é estar lá dentro?</td></tr>
+          <tr><td>Erro comum</td><td>Chamar de gêmeo o que é só um 3D</td><td>Achar que o óculos é a tecnologia</td></tr>
+        </tbody>
+      </table>
+      <p class="src">Mercado global estimado entre <b>26 e 44 bilhões de dólares</b> em 2026, conforme a consultoria. A diferença de 70% entre elas é definição de mercado, não bola de cristal. É o próprio assunto da palestra aparecendo de novo: sem definição, a métrica é chute com casa decimal.</p>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer class="chrome">
@@ -551,7 +567,7 @@
   </div>
   <div class="chrome__nav">
     <button id="prev" aria-label="Slide anterior">&larr;</button>
-    <span class="counter"><b id="cur">1</b>/<span id="total">27</span></span>
+    <span class="counter"><b id="cur">1</b>/<span id="total">28</span></span>
     <button id="next" aria-label="Próximo slide">&rarr;</button>
   </div>
 </footer>

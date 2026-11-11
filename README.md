@@ -6,7 +6,7 @@ Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, q
 Evento: **Data & AI in Practice**, MongoDB User Group Brasília.
 Sábado, 28 de novembro de 2026, das 09:00 às 12:00, Faculdade CCI.
 Palestrantes: Victor Gomes (PowerComm) e Filipe Neves (Zetti), com **MQL vs SQL**.
-27 slides, previstos para 30 a 40 minutos.
+27 slides mais um bônus, previstos para 30 a 40 minutos.
 
 ## O que tem aqui
 
@@ -19,7 +19,7 @@ palestra-mug-ia/
 │   ├── design-kit/           prints do Design Kit
 │   └── co-speaker/           prints do deck do Filipe
 └── site/
-    ├── index.html            os 27 slides
+    ├── index.html            os 27 slides mais o bônus
     ├── styles.css            sistema visual, tela cheia
     ├── deck.js               navegação e transições
     ├── raffle.js             sorteio ao vivo
@@ -65,7 +65,7 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 | 4 a 7 | **01 Recrutamento e seleção** | A entrevista ganhou uma rodada de IA sem perder a de algoritmo, a prova da Meta com IA do lado e a regra que não mudou: pensar antes de fazer |
 | 8 a 12 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
 | 13 a 17 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, grupo de controle e experimento, RevOps |
-| 18 a 23 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, gêmeo digital e produto que reage ao contexto |
+| 18 a 23 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, e o produto que reage ao contexto |
 | 24 a 27 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
 
 A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 22 fecha o ciclo em voz alta: a linha de teste da tabela é a etapa 8 da lista do bloco 01, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
@@ -148,6 +148,12 @@ Se um dia voltar um número menor que o esperado, olhe primeiro a versão na jan
 A página do LinkedIn tem Content-Security-Policy que proíbe falar com `localhost`. Testei `fetch`, `XMLHttpRequest` e `fetch` nativo de iframe: os três são bloqueados antes de sair. Não existe jeito de o coletor entregar direto no deck sem desligar proteção do navegador, o que não vale a pena. Daí o clique a mais no passo 3.
 
 O endpoint `/api/raffle` do `server.py` continua existindo e o slide continua escutando, então se um dia o coletor rodar de um contexto sem essa restrição, a lista chega sozinha.
+
+### O slide bônus
+
+Depois do obrigado existe um slide extra sobre **gêmeo digital**, marcado em âmbar como bônus. Ele fica fora do fluxo principal de propósito: se o tempo apertar, você encerra no obrigado e ninguém percebe. Se sobrar tempo, ou se alguém perguntar na rodada de perguntas, é só avançar mais uma vez.
+
+Traz a definição, a tabela que separa gêmeo digital de óculos de imersão, o tamanho estimado do mercado e o gancho para o seu relato da FIAP Rio.
 
 ### A tela do pódio
 
