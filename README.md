@@ -139,7 +139,9 @@ Do JSON ele cruza cada comentário com o perfil de quem comentou e devolve nome 
 
 O LinkedIn usa três formas de id na URL e as três são aceitas: `activity`, `ugcPost` e `share`. A API de comentários entende as duas primeiras. **`share` não funciona**, porque o id de share é diferente do id da atividade e a consulta volta vazia, então nesse caso o coletor troca pelo `activity` que a página carrega.
 
-Um detalhe que custou um erro: a mesma página traz `urn:li:activity:…` e `urn:li:ugcPost:…` do mesmo post. Isso não são dois posts, e a versão anterior desistia achando que eram. Reações são tentadas em seguida, como bônus: a rota responde, mas no teste veio zero, então não conte com elas.
+Um detalhe que custou um erro: a mesma página traz `urn:li:activity:…` e `urn:li:ugcPost:…` do mesmo post. Isso não são dois posts, e a versão anterior desistia achando que eram.
+
+**Reações também entram.** O coletor varre os seis tipos, paginando cada um até o fim, e junta com quem comentou sem repetir ninguém. No post do MUG isso fez a diferença entre 4 e 103 participantes.
 
 Testes feitos:
 
