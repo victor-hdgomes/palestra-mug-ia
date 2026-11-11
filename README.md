@@ -62,7 +62,7 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 | Slides | Bloco | O fio |
 |---|---|---|
 | 1 a 4 | Abertura | Capa, quem fala, código de conduta do evento, mapa das quatro portas |
-| 5 a 10 | **01 No processo seletivo** | As dez etapas que passaram a cair, a prova da Meta com IA do lado, a regra que não mudou (pensar antes de fazer) e seu relato de Google, Spotify e Globo |
+| 5 a 10 | **01 No processo seletivo** | As dez etapas que passaram a cair, a prova da Meta com IA do lado, a regra que não mudou (pensar antes de fazer) e seu relato de Google, Spotify e Mobil |
 | 11 a 15 | **02 No organograma** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
 | 16 a 20 | **03 Na planilha** | A conta da diretoria, OKR e KPI com IA dentro, grupo de controle e experimento, RevOps |
 | 21 a 26 | **04 No que ainda não se mede** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, gêmeo digital e produto que reage ao contexto |
@@ -105,7 +105,7 @@ Ainda cabe, se você quiser e sobrar tempo: slide de chamada para palestrantes, 
 
 ## O que falta você preencher
 
-1. **Slide 10**, Google, Spotify e Globo: em que etapa o assunto IA apareceu, a pergunta e o que você entendeu que queriam ouvir. É o coração do bloco 01.
+1. **Slide 10**, Google, Spotify e Mobil: em que etapa o assunto IA apareceu, a pergunta e o que você entendeu que queriam ouvir. É o coração do bloco 01.
 2. **Slide 26**, caso da sua empresa: uso por faixa de horário, o que mudou na mensagem e o efeito medido. É o único número primário da palestra. No mesmo slide, o evento da FIAP Rio já está preenchido como meetup Sports Tech, falta conferir a data e o que foi demonstrado.
 Seus contatos já estão no deck: foto no avatar da capa e do encerramento, **linkedin.com/in/victor-hdgomes** e **instagram.com/victorgomes.02** no slide 2 e no fecho, e um QR do LinkedIn ao lado do QR da MUG no último slide. Só esses dois canais, como você pediu.
 
