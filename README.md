@@ -156,15 +156,15 @@ A página do LinkedIn tem Content-Security-Policy que proíbe falar com `localho
 
 O endpoint `/api/raffle` do `server.py` continua existindo e o slide continua escutando, então se um dia o coletor rodar de um contexto sem essa restrição, a lista chega sozinha.
 
-### O slide 1, o banner do evento
+### O slide 1, a abertura do evento
 
-O deck abre com o **banner do evento refeito em código**, com a mesma composição do Design Kit, slide 24: serra de montanhas em SVG sobre fundo creme, logo da MongoDB, data e horário, o título do encontro e a faixa escura embaixo com os dois palestrantes.
+O deck abre com o **slide do evento**, não com a sua palestra: nome do encontro, data, local e os dois palestrantes com foto. Serve para a foto final, quando vocês dois estiverem na frente.
 
-Foi refeito em HTML e SVG, e não usado como imagem, para escalar junto com o resto do deck em qualquer proporção de tela, sem barra preta nem corte. As duas fotos foram recortadas do PNG oficial, que ficou guardado em `research/design-kit/banner-evento-slide24.png` para comparação.
+Ele usa a mesma linguagem visual da capa, as faixas diagonais que sobem da esquerda para a direita, em vez de copiar o banner do Luma. A tentativa de reproduzir o banner oficial em código está no histórico do git, e o PNG exportado continua em `research/design-kit/banner-evento-slide24.png`.
 
-Nessa tela o rodapé com a logo e o contador **some sozinho**, para a foto sair limpa. Volta no slide seguinte. Isso é controlado por `data-chrome="off"` na seção.
+Nessa tela o rodapé com a logo e o contador **some sozinho**, para a foto sair limpa. Volta no slide seguinte, e isso é controlado por `data-chrome="off"` na seção.
 
-No fim da palestra, aperte **Home** para voltar nele na hora da foto com o pessoal.
+No fim da palestra, aperte **Home** para voltar nele na hora da foto.
 
 ### A tela do pódio
 
