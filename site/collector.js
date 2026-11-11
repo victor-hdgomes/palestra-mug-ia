@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var VERSION = 'v4';
+  var VERSION = 'v5';
   var DECK = 'http://localhost:4321/api/raffle';
   var PAGE = 100;
   var MAX_PAGES = 25;
@@ -50,40 +50,61 @@
        /feed/update/urn%3Ali%3Aactivity%3A123/
        /posts/fulano_hashtag-hashtag-activity-123-AbCd?utm_source=share
        /feed/update/urn:li:ugcPost:123/
-     Se a URL não tiver id, procura na própria página, mas só aceita
-     quando existe um post só, senão não dá para saber qual é. */
+       /posts/fulano_hashtags-ugcPost-123-AbCd
+       /posts/fulano_hashtags-share-123-AbCd
+
+     A API de comentários aceita activity e ugcPost. Não aceita share:
+     o id de share é diferente do id da atividade e volta vazio, então
+     nesse caso a gente resolve pelo urn que a própria página carrega. */
   function parseUrn(str) {
     if (!str) return null;
     var u = decodeURIComponent(String(str));
     var pats = [
       /urn:li:(activity|ugcPost|share):(\d+)/i,
-      /[?&#/_-]activity[-:](\d{15,25})/i,
-      /\bactivity[-:](\d{15,25})/i
+      /[?&#/_-](activity|ugcPost|share)[-:](\d{15,25})/i
     ];
     for (var i = 0; i < pats.length; i++) {
       var m = u.match(pats[i]);
       if (m) {
-        return m.length === 3
-          ? { type: m[1], id: m[2] }
-          : { type: 'activity', id: m[1] };
+        var t = m[1].toLowerCase() === 'ugcpost' ? 'ugcPost' : m[1].toLowerCase();
+        return { type: t, id: m[2] };
       }
     }
     return null;
   }
 
-  function findPost() {
-    // 1) a URL que você colou no passo 1 do deck vem junto com o script
-    var fromDeck = parseUrn(window.MUG_POST_URL);
-    if (fromDeck) return fromDeck;
-
-    // 2) a URL desta aba
-    var fromHere = parseUrn(location.href);
-    if (fromHere) return fromHere;
-
-    // 3) a página inteira, mas só se houver um post e nenhuma dúvida
+  /* os urns que a página carrega. Um mesmo post aparece com dois:
+     urn:li:activity e urn:li:ugcPost. Isso não quer dizer dois posts. */
+  function urnsDaPagina() {
     var all = (document.documentElement.innerHTML.match(/urn:li:(?:activity|ugcPost):\d+/g) || []);
     var uniq = [];
     all.forEach(function (x) { if (uniq.indexOf(x) === -1) uniq.push(x); });
+    return uniq;
+  }
+
+  function activityDaPagina() {
+    var acts = urnsDaPagina().filter(function (u) { return u.indexOf(':activity:') > 0; });
+    if (acts.length === 1) return { type: 'activity', id: acts[0].split(':')[3] };
+    return null;
+  }
+
+  function findPost() {
+    // 1) a URL que você colou no passo 1 do deck vem junto com o script
+    // 2) a URL desta aba
+    var achado = parseUrn(window.MUG_POST_URL) || parseUrn(location.href);
+
+    // share não serve para consultar: troca pelo activity que a página tem
+    if (achado && achado.type === 'share') {
+      var resolvido = activityDaPagina();
+      if (resolvido) return resolvido;
+    }
+    if (achado) return achado;
+
+    // 3) a página inteira. Prefere o activity, que é o que a API entende.
+    var daPagina = activityDaPagina();
+    if (daPagina) return daPagina;
+
+    var uniq = urnsDaPagina();
     if (uniq.length === 1) {
       var p = uniq[0].split(':');
       return { type: p[2], id: p[3] };

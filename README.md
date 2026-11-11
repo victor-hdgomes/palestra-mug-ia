@@ -134,7 +134,11 @@ GET /voyager/api/feed/comments?count=100&q=comments&sortOrder=RELEVANCE&start=0&
 
 Do JSON ele cruza cada comentário com o perfil de quem comentou e devolve nome limpo. Pagina sozinho, inclui respostas de comentários e **tira você da urna**, já que o dono do post não concorre.
 
-**Qual post ele lê.** Nesta ordem: a URL que você colou no passo 1, que vai embutida no script quando você clica em *Copiar coletor*; depois a URL da aba; depois a página, mas só se houver um post só. Se ainda assim houver dúvida, ele pergunta em vez de chutar. Isso cobre `/feed/update/urn:li:activity:123`, a forma codificada com `%3A`, o permalink `/posts/fulano_hashtags-activity-123-AbCd` e `ugcPost`. Reações são tentadas em seguida, como bônus: a rota responde, mas no teste veio zero, então não conte com elas.
+**Qual post ele lê.** Nesta ordem: a URL que você colou no passo 1, que vai embutida no script quando você clica em *Copiar coletor*; depois a URL da aba; depois o urn de atividade que a própria página carrega. Se ainda assim houver dúvida, ele pergunta em vez de chutar.
+
+O LinkedIn usa três formas de id na URL e as três são aceitas: `activity`, `ugcPost` e `share`. A API de comentários entende as duas primeiras. **`share` não funciona**, porque o id de share é diferente do id da atividade e a consulta volta vazia, então nesse caso o coletor troca pelo `activity` que a página carrega.
+
+Um detalhe que custou um erro: a mesma página traz `urn:li:activity:…` e `urn:li:ugcPost:…` do mesmo post. Isso não são dois posts, e a versão anterior desistia achando que eram. Reações são tentadas em seguida, como bônus: a rota responde, mas no teste veio zero, então não conte com elas.
 
 Testes feitos:
 
