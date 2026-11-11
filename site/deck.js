@@ -81,6 +81,7 @@
       curEl.textContent = index + 1;
       bar.style.width = ((index + 1) / slides.length * 100) + '%';
       chrome.classList.toggle('on-light', (slides[index].dataset.bg || 'slate') !== 'slate');
+      document.body.classList.toggle('sem-chrome', slides[index].dataset.chrome === 'off');
       history.replaceState(null, '', '#/' + (index + 1));
       markOverview();
     }
