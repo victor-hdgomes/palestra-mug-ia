@@ -1184,16 +1184,3 @@ span.speaker__avatar img{
 @media (max-height: 800px){
   .slide--bowtie{ --u: min(.86vw, 1.46vh); }
 }
-
-/* ---------- slide bônus ---------- */
-.slide--bonus{ --u: min(.95vw, 1.6vh); }
-.bonus__tag{
-  font-family:var(--font-cond);
-  font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:.12em;
-  font-size:calc(1.15*var(--u));
-  color:var(--amber);
-  margin-bottom:calc(-1.4*var(--u));
-}
-.slide--bonus h2{ color:var(--lime); }
