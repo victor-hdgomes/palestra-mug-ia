@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Links · Data &amp; AI in Practice · MUG Brasília</title>
+<meta name="description" content="Todos os links do encontro do MongoDB User Group Brasília.">
+<link rel="icon" href="logo-mongodb-white.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Gothic&family=Special+Gothic+Condensed+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#001E2B; --slate-2:#00303F;
+  --green:#00ED64; --lime:#B4FF3A;
+  --green-600:#05B861; --green-700:#00684A; --green-800:#023430;
+  --amber:#FFAD00; --white:#fff; --body:#C9D4D8; --muted:#7F9BA6;
+  --rule:rgba(0,237,100,.28);
+  --cond:"Special Gothic Condensed One","Arial Narrow",sans-serif;
+  --sans:"Special Gothic",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--slate); color:var(--body);
+  font-family:var(--sans); line-height:1.5;
+  min-height:100vh; display:flex; flex-direction:column; align-items:center;
+  padding:28px 18px 56px;
+  -webkit-font-smoothing:antialiased;
+}
+.art{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.art i{position:absolute;top:-20%;height:160%;transform:rotate(-18deg)}
+.art i:nth-child(1){left:-6%;width:30%;background:var(--green-800)}
+.art i:nth-child(2){left:20%;width:20%;background:var(--green-700)}
+.art i:nth-child(3){left:44%;width:18%;background:var(--green-600)}
+.art i:nth-child(4){left:66%;width:22%;background:var(--green)}
+.art i:nth-child(5){left:86%;width:24%;background:var(--lime)}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(170deg,rgba(0,30,43,.93) 0%,rgba(0,30,43,.97) 55%,var(--slate) 100%)}
+
+.wrap{position:relative;z-index:1;width:100%;max-width:520px}
+
+header{text-align:center;margin-bottom:26px}
+.logo{height:22px;width:auto;margin-bottom:18px}
+.eyebrow{
+  font-family:var(--cond);font-weight:700;text-transform:uppercase;
+  letter-spacing:.09em;font-size:13px;color:var(--green);margin-bottom:8px
+}
+h1{
+  font-family:var(--cond);font-weight:700;text-transform:uppercase;
+  font-size:clamp(30px,8vw,42px);line-height:1.02;color:var(--white);letter-spacing:.01em
+}
+.quando{margin-top:10px;font-size:14px;color:var(--muted)}
+
+h2{
+  font-family:var(--cond);font-weight:700;text-transform:uppercase;
+  letter-spacing:.07em;font-size:13px;color:var(--green);
+  margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.1)
+}
+
+a.item{
+  display:flex;align-items:center;gap:14px;
+  padding:14px 16px;margin-bottom:9px;
+  border:1px solid var(--rule);border-radius:10px;
+  background:rgba(0,237,100,.04);
+  text-decoration:none;color:inherit;
+  transition:background .15s,border-color .15s,transform .1s;
+}
+a.item:active{transform:translateY(1px)}
+a.item:hover{background:rgba(0,237,100,.1);border-color:var(--green)}
+a.item.destaque{background:rgba(0,237,100,.12);border-color:var(--green)}
+.ico{
+  flex:none;width:38px;height:38px;border-radius:9px;
+  background:var(--green);color:var(--slate);
+  display:grid;place-items:center;
+  font-family:var(--cond);font-weight:700;font-size:15px;text-transform:uppercase
+}
+.txt{min-width:0;flex:1}
+.txt b{display:block;color:var(--white);font-size:16px;font-weight:600;line-height:1.25}
+.txt small{display:block;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seta{flex:none;color:var(--green);font-size:17px;opacity:.7}
+
+footer{margin-top:30px;text-align:center;font-size:12px;color:var(--muted);line-height:1.6}
+footer b{color:var(--body);font-weight:600}
+.micro{
+  display:block;margin-top:14px;
+  font-family:var(--cond);font-size:10px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);opacity:.55
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="wrap">
+  <header>
+    <img class="logo" src="logo-mongodb-white.svg" alt="MongoDB">
+    <p class="eyebrow">MongoDB User Group, Brasília</p>
+    <h1>Data &amp; AI<br>in Practice</h1>
+    <p class="quando">Sábado, 28 de novembro de 2026 · 09:00 às 12:00 · Faculdade CCI</p>
+  </header>
+
+  <h2>Do encontro</h2>
+
+  <!-- O link do post é o único que muda no dia. Troque o href abaixo e publique. -->
+  <a class="item destaque" id="postDoEvento" href="https://www.linkedin.com/in/victor-hdgomes/recent-activity/all/">
+    <span class="ico">in</span>
+    <span class="txt"><b>Post do evento no LinkedIn</b><small>comente ou reaja para entrar no sorteio</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <a class="item" href="https://mdb.link/mugfeedback">
+    <span class="ico">fb</span>
+    <span class="txt"><b>Feedback do evento</b><small>mdb.link/mugfeedback</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <a class="item" href="https://mdb.link/mug-brasilia">
+    <span class="ico">mug</span>
+    <span class="txt"><b>Entre na MUG Brasília</b><small>mdb.link/mug-brasilia</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <h2>A palestra</h2>
+
+  <a class="item" href="./">
+    <span class="ico">ia</span>
+    <span class="txt"><b>Como as empresas estão usando IA hoje</b><small>os slides, para rever com calma</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <h2>Falar comigo</h2>
+
+  <a class="item" href="https://www.linkedin.com/in/victor-hdgomes/">
+    <span class="ico">in</span>
+    <span class="txt"><b>Victor Hugo Gomes no LinkedIn</b><small>linkedin.com/in/victor-hdgomes</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <a class="item" href="https://www.instagram.com/victorgomes.02/">
+    <span class="ico">ig</span>
+    <span class="txt"><b>Victor no Instagram</b><small>instagram.com/victorgomes.02</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <h2>Quer fazer parte</h2>
+
+  <a class="item" href="https://mdb.link/mug-speakercall">
+    <span class="ico">mic</span>
+    <span class="txt"><b>Palestrar num MUG</b><small>mdb.link/mug-speakercall</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <a class="item" href="https://mdb.link/mug-venuecall">
+    <span class="ico">pin</span>
+    <span class="txt"><b>Oferecer um espaço</b><small>mdb.link/mug-venuecall</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <a class="item" href="https://mdb.link/usergroups">
+    <span class="ico">ug</span>
+    <span class="txt"><b>MongoDB User Groups pelo mundo</b><small>mdb.link/usergroups</small></span>
+    <span class="seta">&rarr;</span>
+  </a>
+
+  <footer>
+    <p>Palestra de <b>Victor Hugo Gomes</b>, Software Engineer na PowerComm.<br>
+    Na mesma manhã, <b>Filipe Neves</b> falou sobre MQL vs SQL.</p>
+    <span class="micro">Build anything. Change everything.</span>
+  </footer>
+</div>
+
+</body>
+</html>

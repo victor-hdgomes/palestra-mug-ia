@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como as empresas estão usando IA hoje | MUG Brasília</title>
+<link rel="icon" href="logo-mongodb-white.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Gothic&family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+
+<div class="progress"><div class="progress__bar" id="progressBar"></div></div>
+<div class="fx" id="fx" aria-hidden="true"></div>
+
+<main class="deck" id="deck">
+
+<!-- 1 -->
+<section class="slide slide--cover" data-kind="cover" data-bg="slate" data-tr="expand">
+  <div class="cover__art" aria-hidden="true">
+    <i style="--c:var(--green-800);--x:2%;  --y:-18%;--w:34%;--h:150%;--r:-18deg;--d:.05s"></i>
+    <i style="--c:var(--green-700);--x:22%; --y:-24%;--w:24%;--h:160%;--r:-18deg;--d:.12s"></i>
+    <i style="--c:var(--green-600);--x:38%; --y:-14%;--w:22%;--h:150%;--r:-18deg;--d:.19s"></i>
+    <i style="--c:var(--green);    --x:54%; --y:-26%;--w:26%;--h:170%;--r:-18deg;--d:.26s"></i>
+    <i style="--c:var(--lime);     --x:74%; --y:-10%;--w:30%;--h:150%;--r:-18deg;--d:.33s"></i>
+  </div>
+  <div class="cover__body">
+    <p class="eyebrow" data-anim>MongoDB User Group, Brasília &nbsp;|&nbsp; Data &amp; AI in Practice<br>Sábado, 28 de novembro de 2026 &nbsp;|&nbsp; 09:00 às 12:00 &nbsp;|&nbsp; Faculdade CCI</p>
+    <h1 class="display" data-anim>Como as<br>empresas estão<br>usando IA hoje</h1>
+    <p class="cover__sub" data-anim>Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, que profissional elas procuram e o que ainda não conseguem provar</p>
+    <div class="speaker" data-anim>
+      <span class="speaker__avatar"><img src="victor-gomes.webp" alt="Victor Hugo Gomes"></span>
+      <span>
+        <b>Victor Hugo Gomes</b>
+        <small>Software Engineer, PowerComm</small>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>Quem fala com vocês</h2>
+  <div class="split">
+    <div data-anim>
+      <ul class="dash">
+        <li>Engenheiro de software, trabalho com produto e dados</li>
+        <li>Passei por processo seletivo no <b>Google</b>, no <b>Spotify</b> e na <b>Globo</b></li>
+        <li>Hoje mexo com IA aplicada a produto: agente, avaliação e métrica</li>
+        <li>Instrumentação de produto: feature flag, experimento, PostHog</li>
+        <li>linkedin.com/in/<b>victor-hdgomes</b> &nbsp;·&nbsp; instagram.com/<b>victorgomes.02</b></li>
+      </ul>
+    </div>
+    <div class="quotebox" data-anim>
+      <p class="quotebox__label">Pegando o bastão do Filipe</p>
+      <p>Ele mostrou que o formato da consulta é o formato do dado.</p>
+      <p>Eu vou falar do outro lado da mesma moeda: <b>o formato do teste precisa ser o formato da saída</b>.</p>
+      <p>E quando a saída é gerada por IA, o teste que você conhece para de funcionar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Código de conduta do evento</h2>
+  <div class="cards4">
+    <div class="card" data-anim><h3>1. Respeito</h3><p>Todo mundo é bem-vindo, de qualquer origem, gênero, idade ou crença.</p><p class="card__tag">Embrace the Power of Differences</p></div>
+    <div class="card" data-anim><h3>2. Colaboração</h3><p>Paciência, gentileza, justiça e honestidade em toda conversa.</p><p class="card__tag">Make it Matter</p></div>
+    <div class="card" data-anim><h3>3. Time</h3><p>Atenção ao espaço e às outras pessoas. Qualquer coisa, fale com a organização.</p><p class="card__tag">Build Together</p></div>
+    <div class="card" data-anim><h3>4. Regras do evento</h3><p>Siga a inscrição, a entrada e saída e as regras das atividades.</p><p class="card__tag">Own What You Do</p></div>
+  </div>
+  <p class="src" data-anim>Código de conduta oficial do MongoDB User Group, conforme o MUG Playbook de outubro de 2026.</p>
+</section>
+
+<!-- 4 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Por onde a IA entrou nas empresas</h2>
+  <ol class="agenda">
+    <li data-anim><span>01</span><b>No processo seletivo</b><small>As etapas que passaram a existir, a prova da Meta com IA junto e o que me perguntaram no Google, no Spotify e na Globo.</small></li>
+    <li data-anim><span>02</span><b>No organograma</b><small>Menos cadeiras de gestão, mais span por gestor, e o efeito disso na sua carreira, na tipagem e nos testes.</small></li>
+    <li data-anim><span>03</span><b>Na planilha</b><small>OKR, KPI, experimento e receita. O que a diretoria cobra de quem levou IA para dentro.</small></li>
+    <li data-anim><span>04</span><b>No que ainda não se mede</b><small>Por que quase metade dos projetos deve ser cancelada e o que usam as empresas que conseguem provar valor.</small></li>
+  </ol>
+</section>
+
+<!-- 5 -->
+<section class="slide slide--section" data-kind="section" data-bg="amber" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>01</span>
+    <h2 class="section__title" data-anim>No processo<br>seletivo</h2>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
+  <h2 data-anim>A entrevista mudou de forma, não de régua</h2>
+  <div class="stats">
+    <div class="stat" data-anim><b>30,2%</b><small>dos relatos de entrevista técnica tinham questão de algoritmo no primeiro trimestre de 2025</small></div>
+    <div class="stat" data-anim><b>30,5%</b><small>os mesmos relatos no terceiro trimestre de 2026. Praticamente parado.</small></div>
+    <div class="stat stat--accent" data-anim><b>4x</b><small>foi o crescimento da rodada sobre IA na entrevista no mesmo período</small></div>
+  </div>
+  <p class="lead" data-anim>Quem apostou que a IA mataria o LeetCode perdeu a aposta. As empresas somaram uma rodada nova e mantiveram a antiga. E as big techs fizeram mais: tiraram o LeetCode do remoto e levaram para o presencial, sem IA.</p>
+  <p class="src" data-anim>Interview Query, "Tech Interviews Got Harder in 2026", relatos de candidatos. Movimento do remoto para o presencial relatado por Augusto Galego, novembro de 2026.</p>
+</section>
+
+<!-- 7 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>As dez etapas que estão caindo agora</h2>
+  <div class="grid10" data-anim>
+    <div><em>01</em><b>Coding com IA junto</b><span>Quebrar o problema antes de promptar</span></div>
+    <div><em>02</em><b>Verificar o output da IA</b><span>Provar que o que ela gerou está certo</span></div>
+    <div><em>03</em><b>Debugar código alheio</b><span>Ninguém mais escreve do zero</span></div>
+    <div><em>04</em><b>LeetCode</b><span>Perdeu força, voltou para o presencial</span></div>
+    <div><em>05</em><b>Explicar a decisão</b><span>Por que esse banco, essa fila, esse modelo</span></div>
+    <div><em>06</em><b>System design</b><span>Ganhou peso, agora com IA no desenho</span></div>
+    <div><em>07</em><b>RAG, harness e agentes</b><span>No lugar de pergunta de baixo nível</span></div>
+    <div><em>08</em><b>Evaluations e qualidade</b><span>Determinismo, faithfulness, quality gate</span></div>
+    <div><em>09</em><b>Segurança</b><span>Prompt injection e IA na pipeline</span></div>
+    <div><em>10</em><b>Quando não usar IA</b><span>Julgamento humano, a pergunta final</span></div>
+  </div>
+  <p class="src" data-anim>Augusto Galego, "10 Conceitos de Backend Que Toda Entrevista Cobra", 3 de novembro de 2026.</p>
+</section>
+
+<!-- 8 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>A prova da Meta com IA do lado</h2>
+  <div class="split split--wide">
+    <div data-anim>
+      <p class="lead">Desde <b>outubro de 2025</b>, a Meta substituiu uma das duas rodadas de código por uma entrevista com assistente de IA disponível. A outra rodada de algoritmo continua, sem IA.</p>
+      <p class="lead">O ambiente é um projeto de vários arquivos escrito por outra pessoa. A IA enxerga os arquivos mas só responde no chat, então todo código passa pela sua mão.</p>
+      <div class="loop loop--3">
+        <div><span>1</span><b>Bug</b><small>achar e corrigir um defeito não algorítmico</small></div>
+        <div><span>2</span><b>Implementação</b><small>mais difícil que um LeetCode médio, 120 linhas ou mais</small></div>
+        <div><span>3</span><b>Otimização</b><small>entradas maiores expõem a fraqueza da solução</small></div>
+      </div>
+    </div>
+    <div data-anim>
+      <h3 class="mini">O que eles pontuam</h3>
+      <ul class="dash">
+        <li><b>Resolução</b> do problema e escolha do algoritmo</li>
+        <li><b>Qualidade</b>, ou seja, entender de verdade o que a IA produziu</li>
+        <li><b>Verificação</b>: rodar, testar, conferir a saída</li>
+        <li><b>Comunicação</b> enquanto trabalha com a IA</li>
+      </ul>
+      <p class="pull">Teste antes de usar. Não tente sair no prompt.</p>
+      <p class="src">Hello Interview, "Meta AI-Enabled Coding Interview". Um candidato foi reprovado por parecer depender demais da IA.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>A regra que não mudou</h2>
+  <p class="hero-line" data-anim>Pensar <b>antes</b> de fazer.</p>
+  <p class="lead" data-anim>Para usar IA você precisa quebrar o problema em partes menores, e isso só acontece se você entendeu o problema. Quem não entendeu não consegue descrever, e quem não consegue descrever não recebe resposta útil.</p>
+  <p class="lead" data-anim>É a mesma pergunta da época do LeetCode, só que feita antes do prompt em vez de antes do código: qual foi a sua linha de raciocínio.</p>
+  <p class="lead lead--accent" data-anim>Um candidato aprovado resumiu assim: <b>você sempre precisa estar no controle</b>. E o fecho do vídeo é ainda mais direto: se você é só uma interface que faz prompt, a empresa não precisa te contratar.</p>
+</section>
+
+<!-- 10 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>O que me perguntaram sobre IA</h2>
+  <div class="cards3">
+    <div class="card" data-anim>
+      <h3>Google</h3>
+      <p class="todo">[etapa em que o assunto apareceu]</p>
+      <p class="todo">[a pergunta sobre IA que fizeram]</p>
+      <p class="todo">[o que eu entendi que eles queriam ouvir]</p>
+    </div>
+    <div class="card" data-anim>
+      <h3>Spotify</h3>
+      <p class="todo">[etapa em que o assunto apareceu]</p>
+      <p class="todo">[a pergunta sobre IA que fizeram]</p>
+      <p class="todo">[o que eu entendi que eles queriam ouvir]</p>
+    </div>
+    <div class="card" data-anim>
+      <h3>Globo</h3>
+      <p class="todo">[etapa em que o assunto apareceu]</p>
+      <p class="todo">[a pergunta sobre IA que fizeram]</p>
+      <p class="todo">[o que eu entendi que eles queriam ouvir]</p>
+    </div>
+  </div>
+  <p class="lead lead--accent" data-anim>O padrão dos três: ninguém perguntou se eu uso IA. Perguntaram <b>como eu sei que ela acertou</b>. Essa é a mesma pergunta que a empresa inteira está tentando responder, e é o assunto do resto da palestra.</p>
+</section>
+
+<!-- 11 -->
+<section class="slide slide--section" data-kind="section" data-bg="orange" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>02</span>
+    <h2 class="section__title" data-anim>No<br>organograma</h2>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
+  <h2 data-anim>A empresa está ficando mais horizontal</h2>
+  <div class="stats">
+    <div class="stat" data-anim><b>10,9 para 12,1</b><small>é a média de reportes diretos por gestor nos Estados Unidos, de 2024 para 2025, puxada por times de 25 pessoas ou mais</small></div>
+    <div class="stat" data-anim><b>50 para 1</b><small>é a proporção na divisão de applied AI engineering da Meta, cerca do dobro do que se considerava limite funcional</small></div>
+    <div class="stat stat--accent" data-anim><b>5.500</b><small>posições de gestão eliminadas de um total de 7.800 na reorganização do varejo da Amazon</small></div>
+  </div>
+  <p class="lead" data-anim>A Meta chegou a oferecer aos gestores uma escolha: dobrar o time ou voltar a ser individual contributor. A ASML anunciou corte de 1.700 posições de gestão em TI, convertidas em engenharia.</p>
+  <p class="lead lead--accent" data-anim>Vale dizer o outro lado: span muito largo aparece associado a queda de engajamento e mais rotatividade, e parte do trabalho do gestor cai no time, que passa a reportar o próprio progresso.</p>
+  <p class="src" data-anim>Gallup, janeiro de 2026 · Fortune, março de 2026, sobre a Meta · Newsweek citando caso da Harvard Business School, sobre a Amazon · Riviera Partners, sobre os riscos.</p>
+</section>
+
+<!-- 13 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Três caminhos, e o do meio encolheu</h2>
+  <div class="cards3">
+    <div class="card" data-anim>
+      <h3>Gestão</h3>
+      <p>Menos cadeiras e span maior. Quem fica passa a cuidar de 12, 25 ou 50 pessoas, com menos tempo por pessoa.</p>
+      <p class="card__tag">O que pesa agora: priorização e decisão sob incerteza</p>
+    </div>
+    <div class="card" data-anim>
+      <h3>Produto <span class="chip">PO / PM</span></h3>
+      <p>Absorve parte de quem viraria gestor. Decide o que entra, prova o efeito com número e responde pelo resultado, não pela entrega.</p>
+      <p class="card__tag">O que pesa agora: experimento, métrica e recorte de problema</p>
+    </div>
+    <div class="card card--accent" data-anim>
+      <h3>Técnico <span class="chip">tech lead / staff</span></h3>
+      <p>Virou destino de carreira, não consolação. Com time grande e pouco gestor, a decisão técnica precisa de alguém que responda por ela.</p>
+      <p class="card__tag">O que pesa agora: arquitetura, revisão e critério de qualidade</p>
+    </div>
+  </div>
+  <p class="lead lead--accent" data-anim>A carreira em Y parou de ser benefício de empresa grande e virou <b>consequência estrutural</b>. Quando some a camada do meio, os dois lados precisam aguentar mais peso.</p>
+</section>
+
+<!-- 14 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
+  <h2 data-anim>Tipagem voltou a crescer, e não por moda</h2>
+  <div class="split split--wide">
+    <div data-anim>
+      <div class="stats stats--stack">
+        <div class="stat"><b>38,5% para 43,6%</b><small>uso de TypeScript no Stack Overflow, de 2025 para 2026, salto de 4,1 pontos</small></div>
+        <div class="stat stat--accent"><b>69% para 78%</b><small>adoção entre desenvolvedores profissionais no State of JS, e cerca de 40% já usam só TypeScript</small></div>
+      </div>
+      <p class="src">Stack Overflow 2026 e State of JS 2025, publicado no início de 2026.</p>
+    </div>
+    <div data-anim>
+      <p class="lead">O argumento prático é simples. Quando muito código entra gerado por máquina, o compilador vira o revisor mais barato que existe. O tipo é o único contrato que a ferramenta verifica sozinha, antes de qualquer pessoa olhar.</p>
+      <p class="lead"><b>Tipo é o teste que roda antes do teste.</b></p>
+      <p class="src">Aviso honesto: não existe estudo controlado ligando tipagem estática à qualidade de código gerado por IA. Os números acima são de adoção. A ligação com IA é argumento, e eu apresento como argumento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
+  <h2 data-anim>Teste virou o gargalo, e tem número</h2>
+  <div class="stats">
+    <div class="stat" data-anim><b>-1,5%</b><small>no throughput de entrega conforme a adoção de IA subiu</small></div>
+    <div class="stat" data-anim><b>-7,2%</b><small>na estabilidade, no mesmo movimento</small></div>
+    <div class="stat stat--accent" data-anim><b>30%</b><small>dos desenvolvedores declaram pouca ou nenhuma confiança no código gerado por IA</small></div>
+  </div>
+  <p class="lead" data-anim>A leitura da DORA aponta três causas: curva de aprendizado, <b>imposto de verificação</b> e pressão sobre sistemas de teste dimensionados para muito menos código. Pelo relatório da CircleCI, o passo limitante deixou de ser escrever e passou a ser <b>integrar</b>.</p>
+  <p class="lead lead--accent" data-anim>Por isso teste entrou na entrevista. Gerar virou commodity. Provar que funciona, não.</p>
+  <p class="src" data-anim>DORA 2025 · CircleCI State of Software 2026, lido pela Thoughtworks · DeviQA, 300 QA engineers: 52% relatam mais bugs e 58% mais carga de teste, com viés de fornecedor de QA.</p>
+</section>
+
+<!-- 16 -->
+<section class="slide slide--section" data-kind="section" data-bg="green" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>03</span>
+    <h2 class="section__title" data-anim>Na<br>planilha</h2>
+  </div>
+</section>
+
+<!-- 17 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
+  <h2 data-anim>A conta que a diretoria está fazendo</h2>
+  <div class="stats">
+    <div class="stat" data-anim><b>56%</b><small>dos CEOs não veem aumento de receita nem redução de custo que dê para medir vindo de IA</small></div>
+    <div class="stat" data-anim><b>11%</b><small>das organizações têm sistema agêntico pronto para produção</small></div>
+    <div class="stat stat--accent" data-anim><b>mais de 40%</b><small>dos projetos de IA agêntica devem ser cancelados até o fim de 2027</small></div>
+  </div>
+  <p class="lead" data-anim>Olhe o motivo do cancelamento, porque quase nunca é o modelo. A Gartner cita custo, valor de negócio pouco claro e controle de risco insuficiente. Dois desses três são problema de medição.</p>
+  <p class="src" data-anim>PwC CEO Survey, janeiro de 2026 · Deloitte Tech Trends 2026 · Gartner, junho de 2025, que é previsão e não taxa observada.</p>
+</section>
+
+<!-- 18 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Onde a IA entra no OKR e no KPI</h2>
+  <table class="tbl" data-anim>
+    <thead><tr><th></th><th>OKR</th><th>KPI</th></tr></thead>
+    <tbody>
+      <tr><td>Pergunta</td><td>Para onde vamos neste trimestre?</td><td>Como estamos indo agora?</td></tr>
+      <tr><td>Muda</td><td>A cada ciclo</td><td>Quase nunca</td></tr>
+      <tr><td>Com IA dentro</td><td>O: o suporte resolve sozinho<br>KR: 40% dos tickets fechados sem humano, com nota de qualidade acima de 4</td><td>Nota média da resposta<br>Custo por ticket<br>Taxa de escalonamento</td></tr>
+      <tr><td>Erro comum</td><td>Virar "implantar IA no suporte", que é tarefa e não resultado</td><td>Medir uso da IA em vez de efeito da IA</td></tr>
+    </tbody>
+  </table>
+  <p class="lead" data-anim>O que Andy Grove criou no Intel em 1983 não foi a meta, foi a <b>evidência obrigatória</b>. O KR existe para ninguém poder dizer que foi bem sem número. Com IA isso vale dobrado, porque a sensação de que está bom chega antes do dado.</p>
+</section>
+
+<!-- 19 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
+  <h2 data-anim>Sem grupo de controle você tem opinião com gráfico</h2>
+  <div class="loop">
+    <div data-anim><span>1</span><b>Hipótese</b><small>ligada a um KR, escrita antes</small></div>
+    <div data-anim><span>2</span><b>Feature flag</b><small>a mudança entra desligada</small></div>
+    <div data-anim><span>3</span><b>Experimento</b><small>métrica primária definida antes</small></div>
+    <div data-anim><span>4</span><b>Leitura</b><small>PostHog: funil, retenção, session replay</small></div>
+    <div data-anim><span>5</span><b>Decisão</b><small>sobe, mata ou itera</small></div>
+  </div>
+  <div class="thirds" data-anim>
+    <div class="third third--good"><b>1/3</b><span>melhora a métrica que você queria melhorar</span></div>
+    <div class="third third--flat"><b>1/3</b><span>não muda nada</span></div>
+    <div class="third third--bad"><b>1/3</b><span>piora, de forma estatisticamente significativa</span></div>
+  </div>
+  <p class="lead lead--accent" data-anim>Resultado da plataforma de experimentação da Microsoft. Em produto muito otimizado piora ainda mais, com relatos de 85% de falha no Bing. Vale igual para IA: trate <b>prompt, modelo e estratégia de busca como feature flag</b>.</p>
+  <p class="src" data-anim>Kohavi e Thomke, Harvard Business Review, e Microsoft Experimentation Platform.</p>
+</section>
+
+<!-- 20 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>RevOps: onde a IA encosta na receita</h2>
+  <table class="tbl" data-anim>
+    <thead><tr><th></th><th>DevOps</th><th>RevOps</th></tr></thead>
+    <tbody>
+      <tr><td>Une</td><td>Dev e Operações</td><td>Produto, Marketing, Vendas e Sucesso do cliente</td></tr>
+      <tr><td>Métrica</td><td>Lead time, frequência de deploy, MTTR</td><td>Ativação, conversão, expansão, churn, receita por conta</td></tr>
+      <tr><td>Pergunta</td><td>Conseguimos entregar rápido e seguro?</td><td>O que entregamos virou dinheiro?</td></tr>
+      <tr><td>Onde a IA entra</td><td>Gerar e revisar código</td><td>Qualificar conta, prever churn, priorizar renovação, atender sozinha</td></tr>
+    </tbody>
+  </table>
+  <div class="stats stats--inline" data-anim>
+    <div class="stat"><b>48%</b><small>das empresas já têm função de RevOps, com crescimento de 15% ao ano desde 2021</small></div>
+    <div class="stat stat--accent"><b>56%</b><small>dos CEOs ainda não veem retorno mensurável de IA</small></div>
+  </div>
+  <p class="lead lead--accent" data-anim>Esses dois números juntos são a palestra inteira. A empresa aprendeu a <b>entregar</b> IA e ainda não aprendeu a <b>medir</b> IA.</p>
+</section>
+
+<!-- 21 -->
+<section class="slide slide--section" data-kind="section" data-bg="cream" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>04</span>
+    <h2 class="section__title" data-anim>No que ainda<br>não se mede</h2>
+  </div>
+</section>
+
+<!-- 22 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>O que muda quando a saída deixa de ser previsível</h2>
+  <table class="tbl tbl--compact" data-anim>
+    <thead><tr><th></th><th>Software tradicional</th><th>Agente de IA</th></tr></thead>
+    <tbody>
+      <tr><td>Saída</td><td>Mesma entrada, mesma saída</td><td>Mesma entrada, saídas diferentes</td></tr>
+      <tr><td>Teste</td><td>Unitário, integração e ponta a ponta. Passa ou falha</td><td>Eval sobre um dataset, com <b>nota</b>, por exemplo de 1 a 5</td></tr>
+      <tr><td>Regressão</td><td>Quebra o build, a esteira fica vermelha</td><td><b>Invisível.</b> Build verde, qualidade caiu</td></tr>
+      <tr><td>Cobertura</td><td>Porcentagem de linhas executadas</td><td>Porcentagem de <b>cenários</b> do dataset cobertos</td></tr>
+      <tr><td>Depuração</td><td>Stack trace</td><td>Trace de execução: prompt, contexto, chamadas de ferramenta, tokens</td></tr>
+      <tr><td>Liberação</td><td>Testes verdes</td><td>Nota mínima e nenhuma queda no conjunto de referência</td></tr>
+    </tbody>
+  </table>
+  <p class="lead lead--accent" data-anim>Repare que a linha de teste é exatamente a etapa 8 da lista do bloco 01. O que a entrevista cobra hoje é o que a empresa não consegue fazer ainda.</p>
+</section>
+
+<!-- 23 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>Como avaliam as empresas que conseguem provar</h2>
+  <div class="cards3">
+    <div class="card" data-anim>
+      <h3>Por código</h3>
+      <p>Tudo que dá para decidir por regra: formato válido, resposta exata, expressão regular, latência, tokens, nome da ferramenta chamada, campo obrigatório presente.</p>
+      <p class="card__tag">Barato, determinístico, roda em toda execução</p>
+    </div>
+    <div class="card" data-anim>
+      <h3>Por modelo <span class="chip">LLM como juiz</span></h3>
+      <p>Onde o julgamento é de sentido: correção, fidelidade ao contexto, tom, se a ferramenta certa foi chamada na hora certa.</p>
+      <p class="card__tag">Escala, mas o juiz não pode ser o mesmo modelo avaliado</p>
+    </div>
+    <div class="card card--accent" data-anim>
+      <h3>Por gente</h3>
+      <p>Fila de anotação para os casos em que os dois primeiros discordam. É o que calibra tudo.</p>
+      <p class="card__tag">Caro, lento, insubstituível</p>
+    </div>
+  </div>
+  <p class="lead lead--accent" data-anim>E o ativo de verdade é o <b>dataset</b>. Comece com vinte casos reais, transforme todo bug de produção em linha nova, separe um conjunto de referência que não muda. Troque de modelo e o prompt morre. Troque de framework e o código morre. O dataset sobrevive aos dois.</p>
+  <p class="src" data-anim>Prática documentada por Langfuse e Arize. Valide o juiz contra nota humana antes de usá-lo para liberar deploy.</p>
+</section>
+
+<!-- 24 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>O ciclo que sustenta isso em produção</h2>
+  <div class="cards4">
+    <div class="card" data-anim><h3>Tracing</h3><p>O que aconteceu nesta execução: prompt, contexto buscado, cada chamada de ferramenta, tokens, latência, erro.</p></div>
+    <div class="card" data-anim><h3>Evaluation</h3><p>Antes de produção. Roda o dataset, gera nota, compara com o conjunto de referência. É a sua esteira.</p></div>
+    <div class="card" data-anim><h3>Monitoring</h3><p>Comportamento ao longo do tempo: queda de qualidade, custo por sessão, erro de ferramenta.</p></div>
+    <div class="card card--accent" data-anim><h3>Optimization</h3><p>O trace vira caso novo no dataset, e o dataset vira prompt melhor, busca melhor e modelo mais barato.</p></div>
+  </div>
+  <p class="lead" data-anim><b>LangChain</b> e <b>LangGraph</b> constroem o agente. <b>Langfuse</b> observa e julga. <b>Microsoft Foundry</b> faz a tríade inteira dentro do Azure, disponível desde março de 2026, publicando no Azure Monitor.</p>
+  <p class="lead lead--accent" data-anim>Os nomes vão mudar. A divisão não: um lugar para construir, um para julgar, um para vigiar. Quem só tem o primeiro tem protótipo.</p>
+</section>
+
+<!-- 25 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
+  <h2 data-anim>Duas peças que apareceram em todo lugar</h2>
+  <div class="split">
+    <div data-anim>
+      <h3 class="mini">MCP</h3>
+      <p class="lead">Virou a tomada padrão entre agente e sistema. Ao padronizar a borda, a empresa passa a <b>medir a borda</b>: qual ferramenta foi chamada, com qual argumento, quanto custou.</p>
+      <div class="stats stats--stack">
+        <div class="stat"><b>41%</b><small>das organizações pesquisadas já rodam MCP em produção, numa amostra de 300 líderes técnicos</small></div>
+        <div class="stat"><b>43%</b><small>dos servidores MCP testados tinham injeção de comando. Retorno de ferramenta é dado, nunca instrução.</small></div>
+      </div>
+    </div>
+    <div data-anim>
+      <h3 class="mini">Banco vetorial</h3>
+      <p class="lead">Quando a busca semântica erra em produção, o modelo recebeu o documento errado e escreveu algo convincente em cima dele. O sintoma parece alucinação, a causa é a busca.</p>
+      <div class="stats stats--stack">
+        <div class="stat stat--accent"><b>mais de 41%</b><small>de ganho de acurácia na recuperação usando busca híbrida, somando vetor denso, esparso e texto completo</small></div>
+      </div>
+      <p class="pull">Meça a busca separado da geração. São dois bugs diferentes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 26 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="expand">
+  <h2 data-anim>Duas apostas que dão visibilidade a quem propõe</h2>
+  <div class="split split--wide">
+    <div data-anim>
+      <h3 class="mini">Gêmeo digital</h3>
+      <p class="lead">Modelo vivo de algo real, alimentado por telemetria contínua, feito para responder "e se" sem encostar no original. É a mesma ideia do dataset de avaliação, aplicada a uma fábrica ou a uma operação inteira.</p>
+      <p class="lead">Fábrica nenhuma troca a linha de produção rodando. Em software a gente troca modelo em produção e chama de deploy.</p>
+      <p class="src">Mercado global estimado entre 26 e 44 bilhões de dólares em 2026, conforme a consultoria. A diferença de 70% entre elas é definição de mercado, não bola de cristal.</p>
+      <p class="src">Estive no meetup <b>FIAP Rio, Sports Tech</b>, sobre como dados e IA estão transformando o futuro do esporte. <span class="todo">[confira a data e acrescente o que foi demonstrado]</span></p>
+    </div>
+    <div class="card card--accent" data-anim>
+      <h3>Produto que reage ao contexto</h3>
+      <p>Sai de cobrar por acesso e passa a cobrar por trabalho entregue. A métrica sai de login e vai para tarefa concluída.</p>
+      <p>O primeiro passo é barato: a saudação do Claude muda conforme a hora do dia.</p>
+      <p class="todo">[uso por faixa de horário na minha empresa: pico, vale, amostra e período]</p>
+      <p class="todo">[o que mudou na mensagem e o efeito medido, com base de comparação]</p>
+      <p class="src">Único número primário da palestra.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 27 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Cinco coisas para levar</h2>
+  <ol class="agenda agenda--take">
+    <li data-anim><span>01</span><b>A entrevista virou duas</b><small>O algoritmo continua em 30% dos processos e voltou para o presencial. A rodada sobre IA cresceu quatro vezes ao lado dela.</small></li>
+    <li data-anim><span>02</span><b>Pensar antes de fazer não mudou</b><small>Quebrar o problema é pré-requisito para usar IA. Quem não entende não consegue nem descrever.</small></li>
+    <li data-anim><span>03</span><b>A camada do meio encolheu</b><small>Span por gestor subiu de 10,9 para 12,1, e a Meta opera em 50 para 1. O caminho técnico virou destino, não consolação.</small></li>
+    <li data-anim><span>04</span><b>Gerar virou commodity, provar não</b><small>Throughput caiu 1,5% e estabilidade 7,2% com IA. Teste e tipagem voltaram a valer porque verificação virou o gargalo.</small></li>
+    <li data-anim><span>05</span><b>Projeto de IA morre de medição</b><small>Mais de 40% devem ser cancelados até 2027 por valor não comprovado, e 56% dos CEOs não veem retorno.</small></li>
+  </ol>
+</section>
+
+<!-- 28 -->
+<section class="slide slide--flat" data-kind="content" data-bg="green" data-tr="panels">
+  <h2 data-anim>E aí, como foi?</h2>
+  <div class="qr">
+    <div class="qr__code" data-anim>
+      <img src="qr-mugfeedback.svg" alt="QR code do formulário oficial de feedback da MongoDB">
+    </div>
+    <div data-anim>
+      <p class="lead">Dois minutos de resposta ajudam a MUG Brasília a decidir tema, formato, horário e local do próximo encontro.</p>
+      <p class="qr__link">mdb.link/mugfeedback</p>
+      <p class="lead">É o formulário oficial da MongoDB, o mesmo usado em todos os MUGs do mundo. O retorno vai para a organização do grupo, não para os palestrantes. Pode ser duro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 29 -->
+<section class="slide slide--raffle" data-kind="content" data-bg="slate" data-tr="expand">
+  <h2 data-anim>Sorteio</h2>
+  <p class="raffle__regra" data-anim>Vale quem <b>reagiu ou comentou</b> no post. Quem já ganhou sai da urna.</p>
+  <div class="raffle" data-anim>
+    <div class="raffle__panel">
+      <ol class="steps">
+        <li>
+          <b>1</b>
+          <div>
+            <span class="steps__t">Cole o link do post e abra</span>
+            <div class="steps__row">
+              <input type="url" id="rfUrl" placeholder="https://www.linkedin.com/posts/...">
+              <button class="btn btn--go" id="rfFetch">Abrir post</button>
+            </div>
+          </div>
+        </li>
+        <li>
+          <b>2</b>
+          <div>
+            <span class="steps__t">Na aba do post, rode o coletor</span>
+            <div class="steps__row">
+              <button class="btn btn--go" id="rfCopyBm">Copiar coletor</button>
+              <a class="btn btn--ghost" id="rfBm" href="#" draggable="true" title="Arraste para a barra de favoritos">arrastar p/ favoritos</a>
+            </div>
+            <small class="steps__help">Cole no console da aba do post (F12) e dê enter. Se o passo 1 estiver preenchido, ele já vai sabendo qual post ler.</small>
+          </div>
+        </li>
+        <li>
+          <b>3</b>
+          <div>
+            <span class="steps__t">Traga a lista para cá <small id="rfCount">0 na urna</small></span>
+            <div class="steps__row">
+              <button class="btn btn--go" id="rfPaste">Colar participantes</button>
+            </div>
+            <textarea id="rfNames" rows="4" placeholder="Dê Ctrl+V com o slide aberto. Dá para corrigir ou digitar aqui também."></textarea>
+          </div>
+        </li>
+      </ol>
+      <p class="raffle__hint" id="rfHint">O LinkedIn não deixa a página dele falar com o deck, então a lista vem pela área de transferência. É um clique a mais, só isso.</p>
+      <div class="fld fld--row">
+        <label class="fld fld--n">
+          <span>Ganhadores</span>
+          <input type="number" id="rfQty" min="1" max="20" value="1">
+        </label>
+        <button class="btn btn--go" id="rfDraw">Sortear</button>
+      </div>
+      <div class="raffle__actions">
+        <button class="btn btn--ghost" id="rfShow">Mostrar na tela</button>
+        <button class="btn btn--ghost" id="rfClear">Limpar urna</button>
+        <button class="btn btn--ghost" id="rfReset">Zerar sorteados</button>
+      </div>
+      <p class="raffle__past" id="rfPast"></p>
+    </div>
+    <div class="raffle__stage">
+      <div class="raffle__roll" id="rfRoll">pronto</div>
+      <ol class="raffle__winners" id="rfWinners"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- 29 -->
+<section class="slide slide--cover slide--end" data-kind="cover" data-bg="slate" data-tr="expand">
+  <div class="cover__art cover__art--end" aria-hidden="true">
+    <i style="--c:var(--green-800);--x:-6%; --y:20%; --w:36%;--h:140%;--r:22deg;--d:.05s"></i>
+    <i style="--c:var(--green-700);--x:14%; --y:28%; --w:26%;--h:140%;--r:22deg;--d:.12s"></i>
+    <i style="--c:var(--green-600);--x:34%; --y:18%; --w:24%;--h:150%;--r:22deg;--d:.19s"></i>
+    <i style="--c:var(--green);    --x:54%; --y:30%; --w:26%;--h:150%;--r:22deg;--d:.26s"></i>
+    <i style="--c:var(--lime);     --x:76%; --y:14%; --w:30%;--h:150%;--r:22deg;--d:.33s"></i>
+  </div>
+  <div class="cover__body">
+    <p class="eyebrow" data-anim>MongoDB User Group, Brasília</p>
+    <h1 class="display display--sm" data-anim>Obrigado</h1>
+    <p class="cover__sub" data-anim>Pergunta, discordância e dado melhor que o meu são muito bem-vindos.</p>
+    <div class="involved" data-anim>
+      <figure class="involved__card">
+        <img class="involved__qr" src="qr-mug-brasilia.svg" alt="QR code do grupo MongoDB User Group Brasília">
+        <figcaption>Entre na MUG<small>mdb.link/mug-brasilia</small></figcaption>
+      </figure>
+      <figure class="involved__card">
+        <img class="involved__qr" src="qr-linkedin.svg" alt="QR code do LinkedIn de Victor Hugo Gomes">
+        <figcaption>Me adiciona<small>linkedin.com/in/victor-hdgomes</small></figcaption>
+      </figure>
+      <ul class="dash">
+        <li>Instagram: <b>instagram.com/victorgomes.02</b></li>
+        <li>Quer palestrar num MUG? <b>mdb.link/mug-speakercall</b></li>
+        <li>Tem um espaço para sediar? <b>mdb.link/mug-venuecall</b></li>
+      </ul>
+    </div>
+    <div class="speaker" data-anim>
+      <span class="speaker__avatar"><img src="victor-gomes.webp" alt="Victor Hugo Gomes"></span>
+      <span>
+        <b>Victor Hugo Gomes</b>
+        <small>linkedin.com/in/victor-hdgomes &nbsp;·&nbsp; instagram.com/victorgomes.02</small>
+      </span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="chrome">
+  <div class="chrome__brand">
+    <img class="logo logo--white" src="logo-mongodb-white.svg" alt="MongoDB">
+    <img class="logo logo--dark"  src="logo-mongodb-dark.svg"  alt="">
+    <span class="micro">BUILD ANYTHING. CHANGE EVERYTHING.</span>
+  </div>
+  <div class="chrome__nav">
+    <button id="prev" aria-label="Slide anterior">&larr;</button>
+    <span class="counter"><b id="cur">1</b>/<span id="total">30</span></span>
+    <button id="next" aria-label="Próximo slide">&rarr;</button>
+  </div>
+</footer>
+
+<div class="podium" id="rfPodium" hidden>
+  <div class="podium__art" aria-hidden="true">
+    <i style="--c:var(--green-800);--x:-8%;--y:-20%;--w:34%;--h:160%;--r:-18deg;--d:.05s"></i>
+    <i style="--c:var(--green-700);--x:16%;--y:-26%;--w:24%;--h:170%;--r:-18deg;--d:.12s"></i>
+    <i style="--c:var(--green-600);--x:38%;--y:-16%;--w:22%;--h:160%;--r:-18deg;--d:.19s"></i>
+    <i style="--c:var(--green);--x:58%;--y:-28%;--w:26%;--h:180%;--r:-18deg;--d:.26s"></i>
+    <i style="--c:var(--lime);--x:80%;--y:-12%;--w:30%;--h:160%;--r:-18deg;--d:.33s"></i>
+  </div>
+  <div class="confetti" id="rfConfetti" aria-hidden="true"></div>
+  <div class="podium__inner">
+    <p class="podium__event">MongoDB User Group, Brasília &nbsp;·&nbsp; Data &amp; AI in Practice</p>
+    <p class="podium__kicker" id="rfPodiumKicker">Ganhador</p>
+    <ol class="podium__names" id="rfPodiumNames"></ol>
+    <p class="podium__foot">Sábado, 28 de novembro de 2026 &nbsp;·&nbsp; Faculdade CCI</p>
+  </div>
+  <img class="podium__logo" src="logo-mongodb-white.svg" alt="MongoDB">
+  <p class="podium__dica">clique em qualquer lugar ou aperte qualquer tecla para voltar</p>
+  <button class="podium__close" id="rfPodiumClose">Fechar</button>
+</div>
+
+<div class="overview" id="overview" hidden>
+  <div class="overview__grid" id="overviewGrid"></div>
+</div>
+
+<div class="hint" id="hint">&larr; &rarr; navegar &nbsp;·&nbsp; <b>O</b> visão geral &nbsp;·&nbsp; <b>F</b> tela cheia</div>
+
+<script src="deck.js?v=6"></script>
+<script src="raffle.js?v=9"></script>
+</body>
+</html>
