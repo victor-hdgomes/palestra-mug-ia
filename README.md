@@ -6,7 +6,7 @@ Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, q
 Evento: **Data & AI in Practice**, MongoDB User Group Brasília.
 Sábado, 28 de novembro de 2026, das 09:00 às 12:00, Faculdade CCI.
 Palestrantes: Victor Gomes (PowerComm) e Filipe Neves (Zetti), com **MQL vs SQL**.
-28 slides, previstos para 30 a 40 minutos.
+27 slides, previstos para 30 a 40 minutos.
 
 ## O que tem aqui
 
@@ -19,7 +19,7 @@ palestra-mug-ia/
 │   ├── design-kit/           prints do Design Kit
 │   └── co-speaker/           prints do deck do Filipe
 └── site/
-    ├── index.html            os 28 slides
+    ├── index.html            os 27 slides
     ├── styles.css            sistema visual, tela cheia
     ├── deck.js               navegação e transições
     ├── raffle.js             sorteio ao vivo
@@ -62,11 +62,11 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 | Slides | Bloco | O fio |
 |---|---|---|
 | 1 a 3 | Abertura | Capa, quem fala, mapa das quatro áreas |
-| 4 a 8 | **01 Recrutamento e seleção** | A entrevista ganhou uma rodada de IA sem perder a de algoritmo, a prova da Meta com IA do lado, a regra que não mudou (pensar antes de fazer) e seu relato de Google, Spotify e Mobil |
-| 9 a 13 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
-| 14 a 18 | **03 Produto e receita** | A conta da diretoria, OKR e KPI com IA dentro, grupo de controle e experimento, RevOps |
-| 19 a 24 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, gêmeo digital e produto que reage ao contexto |
-| 25 a 28 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
+| 4 a 7 | **01 Recrutamento e seleção** | A entrevista ganhou uma rodada de IA sem perder a de algoritmo, a prova da Meta com IA do lado e a regra que não mudou: pensar antes de fazer |
+| 8 a 12 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
+| 13 a 17 | **03 Produto e receita** | A conta da diretoria, OKR e KPI com IA dentro, grupo de controle e experimento, RevOps |
+| 18 a 23 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, gêmeo digital e produto que reage ao contexto |
+| 24 a 27 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
 
 A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 22 fecha o ciclo em voz alta: a linha de teste da tabela é a etapa 8 da lista do bloco 01, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
 
@@ -105,13 +105,12 @@ Ainda cabe, se você quiser e sobrar tempo: slide de chamada para palestrantes, 
 
 ## O que falta você preencher
 
-1. **Slide 8**, Google, Spotify e Mobil: em que etapa o assunto IA apareceu, a pergunta e o que você entendeu que queriam ouvir. É o coração do bloco 01.
-2. **Slide 24**, caso da sua empresa: uso por faixa de horário, o que mudou na mensagem e o efeito medido. É o único número primário da palestra. No mesmo slide, o evento da FIAP Rio já está preenchido como meetup Sports Tech, falta conferir a data e o que foi demonstrado.
+1. **Slide 23**, caso da sua empresa: uso por faixa de horário, o que mudou na mensagem e o efeito medido. É o único número primário da palestra. No mesmo slide, o evento da FIAP Rio já está preenchido como meetup Sports Tech, falta conferir a data e o que foi demonstrado.
 Seus contatos já estão no deck: foto no avatar da capa e do encerramento, **linkedin.com/in/victor-hdgomes** e **instagram.com/victorgomes.02** no slide 2 e no fecho, e um QR do LinkedIn ao lado do QR da MUG no último slide. Só esses dois canais, como você pediu.
 
 Os QR codes já estão prontos e não dependem de internet no dia.
 
-## Sorteio (slide 28)
+## Sorteio (slide 27)
 
 O painel está numerado e cada botão faz uma coisa só.
 
