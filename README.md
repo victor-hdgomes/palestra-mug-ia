@@ -66,7 +66,7 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 | 8 a 12 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
 | 13 a 17 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, grupo de controle e experimento, RevOps |
 | 18 a 23 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, e o produto que reage ao contexto |
-| 24 a 27 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
+| 24 a 28 | Fecho | Cinco coisas para levar, o bônus de gêmeo digital, feedback com QR, sorteio e encerramento | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
 
 A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 22 fecha o ciclo em voz alta: a linha de teste da tabela é a etapa 8 da lista do bloco 01, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
 
@@ -155,7 +155,7 @@ O endpoint `/api/raffle` do `server.py` continua existindo e o slide continua es
 
 ### O slide bônus
 
-Depois do obrigado existe um slide extra sobre **gêmeo digital**, marcado em âmbar como bônus. Ele fica fora do fluxo principal de propósito: se o tempo apertar, você encerra no obrigado e ninguém percebe. Se sobrar tempo, ou se alguém perguntar na rodada de perguntas, é só avançar mais uma vez.
+Logo depois dos takeaways, antes do slide de feedback, existe um slide sobre **gêmeo digital** marcado em âmbar como bônus. Se o tempo apertar, é só passar direto. Se sobrar, você para nele.
 
 Traz a definição, a tabela que separa gêmeo digital de óculos de imersão, o tamanho estimado do mercado e o gancho para o seu relato da FIAP Rio.
 
