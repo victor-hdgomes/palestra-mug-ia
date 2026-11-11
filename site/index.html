@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Gothic&family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=19">
+<link rel="stylesheet" href="styles.css?v=21">
 </head>
 <body>
 
@@ -18,8 +18,33 @@
 <main class="deck" id="deck">
 
 <!-- 1 -->
-<section class="slide slide--banner" data-kind="cover" data-bg="slate" data-tr="expand" data-chrome="off">
-  <img src="banner-evento.png" alt="Data & AI in Practice, MongoDB User Group Brasília, sábado 28 de novembro de 2026, das 09:00 às 12:00, com Victor Gomes da PowerComm e Filipe Neves da Zetti">
+<section class="slide slide--banner" data-kind="cover" data-bg="cream" data-tr="expand" data-chrome="off">
+  <svg class="banner__serra" viewBox="0 0 1920 780" preserveAspectRatio="none" aria-hidden="true">
+    <polygon points="1520,780 1920,250 1920,780" fill="var(--green-800)"/>
+    <polygon points="1160,780 1600,330 1920,500 1920,780" fill="var(--green-700)"/>
+    <polygon points="880,780 1310,260 1740,780" fill="var(--lime)"/>
+    <polygon points="600,780 1000,390 1400,780" fill="var(--green)"/>
+    <polygon points="230,780 630,500 1030,780" fill="var(--lime)"/>
+    <polygon points="-60,780 290,600 640,780" fill="var(--green-600)"/>
+  </svg>
+
+  <div class="banner__topo">
+    <img class="banner__logo" src="logo-mongodb-dark.svg" alt="MongoDB" data-anim>
+    <p class="banner__ug" data-anim><b>User Group,</b> Brasília</p>
+    <p class="banner__quando" data-anim>Sábado, 28 novembro, 2026 &nbsp;|&nbsp; 09:00 - 12:00</p>
+    <h1 class="banner__titulo" data-anim>Data &amp; AI in Practice</h1>
+  </div>
+
+  <div class="banner__rodape">
+    <figure class="banner__quem" data-anim>
+      <img src="foto-victor.png" alt="Victor Gomes">
+      <figcaption><b>Victor Gomes</b><span>Software engineer<br>PowerComm</span></figcaption>
+    </figure>
+    <figure class="banner__quem" data-anim>
+      <img src="foto-filipe.png" alt="Filipe Neves">
+      <figcaption><b>Filipe Neves</b><span>Software engineer<br>Zetti</span></figcaption>
+    </figure>
+  </div>
 </section>
 
 <!-- 2 -->

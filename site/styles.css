@@ -1185,20 +1185,90 @@ span.speaker__avatar img{
   .slide--bowtie{ --u: min(.86vw, 1.46vh); }
 }
 
-/* ---------- banner do evento, slide de abertura e da foto ---------- */
+/* ---------- banner do evento, refeito em código ----------
+   Mesma composição do Design Kit, slide 24, mas em HTML e SVG para
+   escalar junto com o resto do deck em qualquer proporção de tela. */
 .slide--banner{
   padding:0;
   display:grid;
-  place-items:center;
-  background:var(--slate);
+  grid-template-rows:1fr auto;
+  background:var(--cream);
+  gap:0;
+  overflow:hidden;
 }
 .slide--banner > *{ max-width:none; margin:0; }
-.slide--banner img{
+
+.banner__serra{
+  position:absolute;
+  inset:0 0 auto 0;
   width:100%;
-  height:100%;
-  object-fit:contain;
+  height:74%;
   display:block;
 }
-/* nessa tela o rodapé some, para a foto sair limpa */
+
+.banner__topo{
+  position:relative; z-index:2;
+  display:flex; flex-direction:column; align-items:center;
+  text-align:center;
+  padding:calc(4*var(--u)) calc(6*var(--u)) 0;
+}
+.banner__logo{ height:calc(6.2*var(--u)); width:auto; }
+.banner__ug{
+  margin-top:calc(1.1*var(--u));
+  font-size:calc(2.1*var(--u));
+  color:var(--slate);
+}
+.banner__ug b{ font-weight:700; }
+.banner__quando{
+  margin-top:calc(2.4*var(--u));
+  font-family:var(--font-cond);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.02em;
+  font-size:calc(2.5*var(--u));
+  color:var(--slate);
+}
+.banner__titulo{
+  margin-top:calc(1.2*var(--u));
+  font-family:var(--font-body);
+  font-weight:700;
+  font-size:calc(8.4*var(--u));
+  line-height:.98;
+  letter-spacing:-.015em;
+  color:var(--slate);
+  max-width:14ch;
+}
+
+.banner__rodape{
+  position:relative; z-index:2;
+  background:var(--slate);
+  display:flex; justify-content:center; align-items:center;
+  gap:calc(5*var(--u));
+  padding:calc(3*var(--u)) calc(4*var(--u));
+}
+.banner__quem{ display:flex; align-items:center; gap:calc(1.5*var(--u)); }
+.banner__quem img{
+  width:calc(9.6*var(--u)); height:calc(9.6*var(--u));
+  border-radius:50%;
+  object-fit:cover;
+  flex:none;
+}
+.banner__quem figcaption{ text-align:left; }
+.banner__quem b{
+  display:block;
+  font-weight:700;
+  font-size:calc(2.1*var(--u));
+  color:var(--white);
+  line-height:1.1;
+}
+.banner__quem span{
+  display:block;
+  margin-top:.2em;
+  font-size:calc(1.55*var(--u));
+  line-height:1.25;
+  color:var(--body);
+}
+
+/* nessa tela o rodapé do deck some, para a foto sair limpa */
 body.sem-chrome .chrome{ opacity:0; pointer-events:none; }
 .chrome{ transition:opacity .3s var(--ease); }

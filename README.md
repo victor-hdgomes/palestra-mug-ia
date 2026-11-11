@@ -158,7 +158,9 @@ O endpoint `/api/raffle` do `server.py` continua existindo e o slide continua es
 
 ### O slide 1, o banner do evento
 
-O deck abre com o **banner oficial do evento**, exportado em PNG direto do Design Kit, slide 24, conforme a regra do kit de baixar em vez de printar. Ele traz os dois palestrantes, com foto, e a data e o horário.
+O deck abre com o **banner do evento refeito em código**, com a mesma composição do Design Kit, slide 24: serra de montanhas em SVG sobre fundo creme, logo da MongoDB, data e horário, o título do encontro e a faixa escura embaixo com os dois palestrantes.
+
+Foi refeito em HTML e SVG, e não usado como imagem, para escalar junto com o resto do deck em qualquer proporção de tela, sem barra preta nem corte. As duas fotos foram recortadas do PNG oficial, que ficou guardado em `research/design-kit/banner-evento-slide24.png` para comparação.
 
 Nessa tela o rodapé com a logo e o contador **some sozinho**, para a foto sair limpa. Volta no slide seguinte. Isso é controlado por `data-chrome="off"` na seção.
 
