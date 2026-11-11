@@ -105,8 +105,9 @@ Ainda cabe, se você quiser e sobrar tempo: slide de chamada para palestrantes, 
 
 ## O que falta você preencher
 
-1. **Slide 23**, caso da sua empresa: uso por faixa de horário, o que mudou na mensagem e o efeito medido. É o único número primário da palestra.
-Seus contatos já estão no deck: foto no avatar da capa e do encerramento, **linkedin.com/in/victor-hdgomes** e **instagram.com/victorgomes.02** no slide 2 e no fecho, e um QR do LinkedIn ao lado do QR da MUG no último slide. Só esses dois canais, como você pediu.
+Nada. Todos os marcadores saíram do deck.
+
+Se quiser trazer o dado de horário da sua empresa depois, o lugar natural é o slide **Parar de vender acesso e passar a vender trabalho feito**, logo abaixo do exemplo da saudação do Claude.
 
 Os QR codes já estão prontos e não dependem de internet no dia.
 
