@@ -6,7 +6,7 @@ Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, q
 Evento: **Data & AI in Practice**, MongoDB User Group Brasília.
 Sábado, 28 de novembro de 2026, das 09:00 às 12:00, Faculdade CCI.
 Palestrantes: Victor Gomes (PowerComm) e Filipe Neves (Zetti), com **MQL vs SQL**.
-27 slides, previstos para 30 a 40 minutos.
+26 slides, previstos para 30 a 40 minutos.
 
 ## O que tem aqui
 
@@ -19,7 +19,7 @@ palestra-mug-ia/
 │   ├── design-kit/           prints do Design Kit
 │   └── co-speaker/           prints do deck do Filipe
 └── site/
-    ├── index.html            os 27 slides
+    ├── index.html            os 26 slides
     ├── styles.css            sistema visual, tela cheia
     ├── deck.js               navegação e transições
     ├── raffle.js             sorteio ao vivo
@@ -65,8 +65,8 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 | 5 a 8 | **01 Recrutamento e seleção** | A entrevista ganhou uma rodada de IA sem perder a de algoritmo, a prova da Meta com IA do lado e a regra que não mudou: pensar antes de fazer |
 | 9 a 13 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
 | 14 a 16 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, RevOps |
-| 17 a 23 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade, MCP e busca vetorial, e o produto que reage ao contexto |
-| 24 a 27 | Fecho | Cinco coisas para levar, feedback com QR, sorteio e encerramento | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
+| 17 a 21 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade e o produto que reage ao contexto |
+| 22 a 26 | Fecho | Cinco coisas para levar, feedback com QR, sorteio e encerramento | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
 
 A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 22 fecha o ciclo em voz alta: a linha de teste da tabela é a etapa 8 da lista do bloco 01, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
 
@@ -111,7 +111,7 @@ Se quiser trazer o dado de horário da sua empresa depois, o lugar natural é o 
 
 Os QR codes já estão prontos e não dependem de internet no dia.
 
-## Sorteio (slide 26)
+## Sorteio (slide 25)
 
 O painel está numerado e cada botão faz uma coisa só.
 
