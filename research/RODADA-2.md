@@ -98,3 +98,22 @@ Extraído do DOM do próprio Playbook, e agora é a fonte da verdade do site:
 ## 8. Link que não abriu
 
 O segundo link enviado (`1Jynp5RDg3MDwOXQGghlSquEsn5Pb_VFswNwckSifplY`) pede login do Google e não abre em sessão anônima. O Design Kit que já estava analisado é outro arquivo (`1IM7YOgcuGklF2dctPBIbGh0UUdg84Cfpud1irlqBYjg`) e esse abre normal. Se o novo tiver algo diferente, precisa ser compartilhado como "qualquer pessoa com o link".
+
+## 9. A gravata-borboleta do ciclo de receita
+
+O desenho é o **Bowtie**, da **Winning by Design** (Jacco van der Kooij), não da HubSpot. A HubSpot tem o **flywheel**, que é circular e substitui o funil pela ideia de impulso; o bowtie mantém o funil e acrescenta a metade de depois da venda.
+
+Sete etapas, com o aperto no meio compartilhado pelos dois lados:
+**Atenção · Educação · Seleção · Compromisso · Onboarding · Impacto · Expansão**
+
+Esquerda é marketing e vendas, direita é produto e sucesso do cliente. A razão de existir, segundo o próprio material da Winning by Design: o funil clássico ficou insuficiente quando a receita passou a ser recorrente, porque ele termina na venda e o dinheiro continua depois dela.
+https://winningbydesign.com/resources/research/bowtie-standard/
+
+### Números usados no slide
+
+- **Retenção líquida de receita (NRR): mediana de 102%** no ano de 2025, numa amostra de 230 empresas, contra 110 a 111% nos anos anteriores. Retenção bruta caiu de 88% para 84%.
+- **Payback de CAC: de 18 para 16 meses**, amostra de 198 empresas. Foi a única métrica de eficiência que melhorou no período.
+- Fonte: relatório Aleph e Benchmarkit de 2026, sobre o ano de 2025.
+  https://www.getaleph.com/blog/2026-saas-benchmarks-takeaways
+- ⚠️ "Receita de expansão já é 40 a 50% do novo ARR" aparece em blog secundário sem fonte primária. Não entrou no slide.
+- ⚠️ A frase comum de que custa de 5 a 25 vezes mais conquistar cliente novo do que manter um não tem fonte primária confiável. Não usar.

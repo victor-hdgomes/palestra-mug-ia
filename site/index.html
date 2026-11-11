@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Gothic&family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
 
@@ -227,6 +227,53 @@
 </section>
 
 <!-- 15 -->
+<section class="slide slide--bowtie" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>O funil não acaba na venda</h2>
+  <div class="bowtie" data-anim>
+    <svg viewBox="0 0 1000 286" role="img" aria-label="Modelo gravata-borboleta: aquisição à esquerda, compromisso no centro, retenção e expansão à direita">
+      <!-- lado esquerdo: aquisição -->
+      <polygon points="0,6 320,104 320,182 0,280" fill="var(--green-800)"/>
+      <polygon points="110,40 320,104 320,182 110,246" fill="var(--green-700)"/>
+      <polygon points="220,74 320,104 320,182 220,212" fill="var(--green-600)"/>
+      <!-- o aperto: a venda -->
+      <rect x="320" y="104" width="360" height="78" fill="var(--amber)"/>
+      <!-- lado direito: retenção e expansão -->
+      <polygon points="680,104 780,74 780,212 680,182" fill="var(--green-600)"/>
+      <polygon points="780,74 890,40 890,246 780,212" fill="var(--green)"/>
+      <polygon points="890,40 1000,6 1000,280 890,246" fill="var(--lime)"/>
+
+      <g class="bowtie__etapa">
+        <text x="55" y="149">Atenção</text>
+        <text x="165" y="149">Educação</text>
+        <text x="270" y="149">Seleção</text>
+        <text x="730" y="149">Onboarding</text>
+        <text x="835" y="149">Impacto</text>
+        <text x="945" y="149">Expansão</text>
+      </g>
+      <text class="bowtie__venda" x="500" y="150">A venda</text>
+
+      <text class="bowtie__lado" x="0" y="300">Marketing e vendas</text>
+      <text class="bowtie__lado bowtie__lado--dir" x="1000" y="300">Produto e sucesso do cliente</text>
+      <text class="bowtie__custo" x="0" y="30">Aqui some dinheiro: CAC</text>
+      <text class="bowtie__custo bowtie__custo--dir" x="1000" y="30">Aqui o dinheiro volta: LTV</text>
+    </svg>
+  </div>
+  <div class="split split--wide">
+    <div data-anim>
+      <p class="lead">Quase toda empresa mede bem a metade esquerda e quase não mede a direita. É por isso que a IA entra primeiro onde já existe número, e some onde o número nunca foi construído.</p>
+      <p class="lead lead--accent">O lado direito é mais barato e cresce composto. Vender de novo para quem já comprou não paga aquisição outra vez.</p>
+    </div>
+    <div data-anim>
+      <div class="stats stats--stack">
+        <div class="stat"><b>102%</b><small>de retenção líquida de receita, mediana de 2025 numa amostra de 230 empresas, contra 110% nos anos anteriores</small></div>
+        <div class="stat stat--accent"><b>18 para 16</b><small>meses de payback do CAC, a única métrica de eficiência que melhorou no período</small></div>
+      </div>
+      <p class="src">Modelo Bowtie, Winning by Design. Benchmarks: Aleph e Benchmarkit, relatório de 2026 sobre o ano de 2025.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 16 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
   <h2 data-anim>Sem grupo de controle você tem opinião com gráfico</h2>
   <div class="loop">
@@ -245,7 +292,7 @@
   <p class="src" data-anim>Kohavi e Thomke, Harvard Business Review, e Microsoft Experimentation Platform.</p>
 </section>
 
-<!-- 16 -->
+<!-- 17 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>RevOps: onde a IA encosta na receita</h2>
   <table class="tbl" data-anim>
@@ -264,7 +311,7 @@
   <p class="lead lead--accent" data-anim>Esses dois números juntos são a palestra inteira. A empresa aprendeu a <b>entregar</b> IA e ainda não aprendeu a <b>medir</b> IA.</p>
 </section>
 
-<!-- 17 -->
+<!-- 18 -->
 <section class="slide slide--section" data-kind="section" data-bg="cream" data-tr="panels">
   <div class="section__inner">
     <span class="section__num" data-anim>04</span>
@@ -272,7 +319,7 @@
   </div>
 </section>
 
-<!-- 18 -->
+<!-- 19 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>O que muda quando a saída deixa de ser previsível</h2>
   <table class="tbl tbl--compact" data-anim>
@@ -289,7 +336,7 @@
   <p class="lead lead--accent" data-anim>Repare que a linha do teste é exatamente o que a entrevista passou a cobrar. O que perguntam hoje é justamente o que a empresa ainda não sabe fazer.</p>
 </section>
 
-<!-- 19 -->
+<!-- 20 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="push">
   <h2 data-anim>Como avaliam as empresas que conseguem provar</h2>
   <div class="cards3">
@@ -313,7 +360,7 @@
   <p class="src" data-anim>Prática documentada por Langfuse e Arize. Valide o juiz contra nota humana antes de usá-lo para liberar deploy.</p>
 </section>
 
-<!-- 20 -->
+<!-- 21 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>O ciclo que sustenta isso em produção</h2>
   <div class="cards4">
@@ -326,7 +373,7 @@
   <p class="lead lead--accent" data-anim>Os nomes vão mudar. A divisão não: um lugar para construir, um para julgar, um para vigiar. Quem só tem o primeiro tem protótipo.</p>
 </section>
 
-<!-- 21 -->
+<!-- 22 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
   <h2 data-anim>Duas peças que apareceram em todo lugar</h2>
   <div class="split">
@@ -349,7 +396,7 @@
   </div>
 </section>
 
-<!-- 22 -->
+<!-- 23 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="expand">
   <h2 data-anim>Duas apostas que dão visibilidade a quem propõe</h2>
   <div class="split split--wide">
@@ -371,7 +418,7 @@
   </div>
 </section>
 
-<!-- 23 -->
+<!-- 24 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>Cinco coisas para levar</h2>
   <ol class="agenda agenda--take">
@@ -383,7 +430,7 @@
   </ol>
 </section>
 
-<!-- 24 -->
+<!-- 25 -->
 <section class="slide slide--flat" data-kind="content" data-bg="green" data-tr="panels">
   <h2 data-anim>E aí, como foi?</h2>
   <div class="qr">
@@ -398,7 +445,7 @@
   </div>
 </section>
 
-<!-- 25 -->
+<!-- 26 -->
 <section class="slide slide--raffle" data-kind="content" data-bg="slate" data-tr="expand">
   <h2 data-anim>Sorteio</h2>
   <p class="raffle__regra" data-anim>Vale quem <b>reagiu ou comentou</b> no post. Quem já ganhou sai da urna.</p>
@@ -459,7 +506,7 @@
   </div>
 </section>
 
-<!-- 26 -->
+<!-- 27 -->
 <section class="slide slide--cover slide--end" data-kind="cover" data-bg="slate" data-tr="expand">
   <div class="cover__art cover__art--end" aria-hidden="true">
     <i style="--c:var(--green-800);--x:-6%; --y:20%; --w:36%;--h:140%;--r:22deg;--d:.05s"></i>
@@ -504,7 +551,7 @@
   </div>
   <div class="chrome__nav">
     <button id="prev" aria-label="Slide anterior">&larr;</button>
-    <span class="counter"><b id="cur">1</b>/<span id="total">26</span></span>
+    <span class="counter"><b id="cur">1</b>/<span id="total">27</span></span>
     <button id="next" aria-label="Próximo slide">&rarr;</button>
   </div>
 </footer>

@@ -1132,3 +1132,55 @@ span.speaker__avatar img{
   color:var(--muted);
   margin-top:.25em;
 }
+
+/* ---------- gravata-borboleta ---------- */
+.bowtie{ width:100%; }
+.bowtie svg{ display:block; width:100%; height:auto; overflow:visible; }
+.bowtie__etapa text{
+  font-family:var(--font-cond);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:19px;
+  fill:var(--white);
+  text-anchor:middle;
+}
+.bowtie__venda{
+  font-family:var(--font-display);
+  font-weight:700;
+  text-transform:uppercase;
+  font-size:30px;
+  fill:var(--slate);
+  text-anchor:middle;
+}
+.bowtie__lado{
+  font-family:var(--font-cond);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  font-size:17px;
+  fill:var(--muted);
+}
+.bowtie__lado--dir{ text-anchor:end; }
+.bowtie__custo{
+  font-family:var(--font-body);
+  font-size:17px;
+  fill:var(--green);
+}
+.bowtie__custo--dir{ text-anchor:end; fill:var(--lime); }
+
+/* nas etapas mais estreitas o nome sai de dentro */
+.bowtie__etapa text:nth-child(3),
+.bowtie__etapa text:nth-child(4){ font-size:17px; }
+
+/* o slide da gravata é mais alto que os outros, então encolhe junto */
+.slide--bowtie{
+  --u: min(.92vw, 1.56vh);
+  gap:calc(1.8*var(--u));
+}
+.slide--bowtie .bowtie{ max-width:calc(92*var(--u)); margin-inline:auto; }
+.slide--bowtie .split{ gap:calc(3*var(--u)); }
+.slide--bowtie .lead{ font-size:calc(1.42*var(--u)); }
+@media (max-height: 800px){
+  .slide--bowtie{ --u: min(.86vw, 1.46vh); }
+}
