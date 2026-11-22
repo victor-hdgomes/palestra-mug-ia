@@ -23,7 +23,7 @@ palestra-mug-ia/
     ├── styles.css            sistema visual, tela cheia
     ├── deck.js               navegação e transições
     ├── raffle.js             sorteio ao vivo
-    ├── server.py             serve o deck e recebe os participantes
+    ├── server.py             servidor local estático do deck
     ├── logo-mongodb*.svg     logo oficial da MongoDB, versão clara e escura
     ├── qr-mugfeedback.svg    QR oficial de feedback (mdb.link/mugfeedback)
     ├── qr-mug-brasilia.svg   QR do grupo (mdb.link/mug-brasilia)
@@ -40,7 +40,7 @@ Servidor já registrado em `.claude/launch.json` da raiz, nome `palestra-mug-ia`
 python palestra-mug-ia/site/server.py 4321
 ```
 
-Precisa ser esse servidor, e não o `http.server`, porque ele também expõe `/api/raffle`, por onde o coletor do LinkedIn entrega os nomes do sorteio.
+Ele serve os arquivos sem cache e mapeia `/links` para `links.html`, igual à Vercel.
 
 ## Controles
 
@@ -123,7 +123,7 @@ Quem já ganhou sai da urna e não volta, nem recarregando a página. **Limpar u
 
 ### O slide do Skill Badge
 
-Logo depois do sorteio vem o slide âmbar com o QR do **mdb.link/mug-brasilia-skill**, e o link escrito embaixo para quem preferir digitar. É o emblema da MongoDB, e o comprovante de horas sai só para quem responder.
+Logo depois do sorteio vem o slide âmbar com o QR do **mdb.link/mug-brasilia-skill**, e o link escrito embaixo para quem preferir digitar. O link leva ao Skill Check do curso **CRUD Operations in MongoDB** na MongoDB University, que entrega o **MongoDB CRUD Operations Skill Badge**. A página pede o e-mail antes de começar, e o comprovante de horas sai só para quem responder.
 
 ### A tela do pódio
 
@@ -137,9 +137,8 @@ Não dependa só de Esc: em tela cheia o Esc sai da tela cheia antes de chegar n
 
 ### Limites honestos
 
-- Depende de API interna do LinkedIn, que pode mudar sem aviso. Teste uma vez na véspera.
-- Ler post por automação vai contra os termos do LinkedIn. É o seu post e o seu navegador, mas a responsabilidade é sua.
 - O estado fica no navegador, então use a **mesma janela** do começo ao fim do sorteio.
+- Recarregar a página mantém a lista e o histórico. Trocar de navegador ou abrir uma aba anônima começa do zero.
 
 ## Pendências de acesso
 
