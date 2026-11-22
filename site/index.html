@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Gothic&family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
+<link rel="stylesheet" href="styles.css?v=34">
 </head>
 <body>
 
@@ -429,43 +429,14 @@
 <!-- 25 -->
 <section class="slide slide--raffle" data-kind="content" data-bg="slate" data-tr="expand">
   <h2 data-anim>Sorteio</h2>
-  <p class="raffle__regra" data-anim>Vale quem <b>reagiu ou comentou</b> no post. Quem já ganhou sai da urna.</p>
+  <p class="raffle__regra" data-anim>Na urna entra quem se registrou. Quem já ganhou sai da lista.</p>
   <div class="raffle" data-anim>
     <div class="raffle__panel">
-      <ol class="steps">
-        <li>
-          <b>1</b>
-          <div>
-            <span class="steps__t">Cole o link do post e abra</span>
-            <div class="steps__row">
-              <input type="url" id="rfUrl" placeholder="https://www.linkedin.com/posts/...">
-              <button class="btn btn--go" id="rfFetch">Abrir post</button>
-            </div>
-          </div>
-        </li>
-        <li>
-          <b>2</b>
-          <div>
-            <span class="steps__t">Na aba do post, rode o coletor</span>
-            <div class="steps__row">
-              <button class="btn btn--go" id="rfCopyBm">Copiar coletor</button>
-              <a class="btn btn--ghost" id="rfBm" href="#" draggable="true" title="Arraste para a barra de favoritos">arrastar p/ favoritos</a>
-            </div>
-            <small class="steps__help">Cole no console da aba do post (F12) e dê enter. Se o passo 1 estiver preenchido, ele já vai sabendo qual post ler.</small>
-          </div>
-        </li>
-        <li>
-          <b>3</b>
-          <div>
-            <span class="steps__t">Traga a lista para cá <small id="rfCount">0 na urna</small></span>
-            <div class="steps__row">
-              <button class="btn btn--go" id="rfPaste">Colar participantes</button>
-            </div>
-            <textarea id="rfNames" rows="4" placeholder="Dê Ctrl+V com o slide aberto. Dá para corrigir ou digitar aqui também."></textarea>
-          </div>
-        </li>
-      </ol>
-      <p class="raffle__hint" id="rfHint">O LinkedIn não deixa a página dele falar com o deck, então a lista vem pela área de transferência. É um clique a mais, só isso.</p>
+      <label class="fld">
+        <span>Participantes <small id="rfCount">0 na urna</small></span>
+        <textarea id="rfNames" rows="9" placeholder="Um nome por linha. Dá para colar com Ctrl+V em qualquer lugar deste slide."></textarea>
+      </label>
+      <p class="raffle__hint" id="rfHint">Cole a lista ou digite aqui. Nomes repetidos entram uma vez só.</p>
       <div class="fld fld--row">
         <label class="fld fld--n">
           <span>Ganhadores</span>
@@ -488,6 +459,21 @@
 </section>
 
 <!-- 26 -->
+<section class="slide slide--flat" data-kind="content" data-bg="amber" data-tr="panels">
+  <h2 data-anim>Leve o selo da MongoDB</h2>
+  <div class="qr">
+    <div class="qr__code" data-anim>
+      <img src="qr-skill.svg" alt="QR code do Skill Badge da MongoDB">
+    </div>
+    <div data-anim>
+      <p class="lead">Quem responde ganha o <b>Skill Badge</b> da MongoDB, aquele emblema que entra no seu LinkedIn e fica valendo.</p>
+      <p class="qr__link">mdb.link/mug-brasilia-skill</p>
+      <p class="lead">E o <b>comprovante de horas</b> do encontro sai só para quem responder. Então vale fazer agora, ainda com a gente aqui.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 27 -->
 <section class="slide slide--cover slide--end" data-kind="cover" data-bg="slate" data-tr="expand">
   <div class="cover__art cover__art--end" aria-hidden="true">
     <i style="--c:var(--green-800);--x:-6%; --y:20%; --w:36%;--h:140%;--r:22deg;--d:.05s"></i>
@@ -532,7 +518,7 @@
   </div>
   <div class="chrome__nav">
     <button id="prev" aria-label="Slide anterior">&larr;</button>
-    <span class="counter"><b id="cur">1</b>/<span id="total">26</span></span>
+    <span class="counter"><b id="cur">1</b>/<span id="total">27</span></span>
     <button id="next" aria-label="Próximo slide">&rarr;</button>
   </div>
 </footer>
@@ -564,6 +550,6 @@
 <div class="hint" id="hint">&larr; &rarr; navegar &nbsp;·&nbsp; <b>O</b> visão geral &nbsp;·&nbsp; <b>F</b> tela cheia</div>
 
 <script src="deck.js?v=7"></script>
-<script src="raffle.js?v=9"></script>
+<script src="raffle.js?v=10"></script>
 </body>
 </html>

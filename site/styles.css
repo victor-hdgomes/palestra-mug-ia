@@ -1061,18 +1061,18 @@ span.speaker__avatar img{
    o resto acompanha porque tudo é calculado em var(--u).
    =========================================================== */
 .slide--raffle{
-  --u: min(.95vw, 1.6vh);
-  justify-content:flex-start;
-  padding-top:calc(4.5*var(--u));
-  padding-bottom:calc(6*var(--u));
-  gap:calc(1.4*var(--u));
+  --u: min(1.05vw, 1.75vh);
+  justify-content:center;
+  padding-bottom:calc(7*var(--u));
+  gap:calc(1.6*var(--u));
 }
 .slide--raffle > *{ flex:none; }
 .slide--raffle .raffle{
-  flex:1 1 auto;
+  flex:none;
   min-height:0;
-  align-items:stretch;
+  align-items:start;
 }
+/* o painel agora é curto, então a urna ocupa a coluna inteira */
 .slide--raffle .raffle__panel{
   min-height:0;
   overflow-y:auto;
@@ -1245,3 +1245,13 @@ span.speaker__avatar img{
 /* nessa tela o rodapé do deck some, para a foto sair limpa */
 body.sem-chrome .chrome{ opacity:0; pointer-events:none; }
 .chrome{ transition:opacity .3s var(--ease); }
+
+/* ---------- slide do Skill Badge, fundo âmbar ---------- */
+.slide--flat[data-bg="amber"]{ color:var(--slate); }
+.slide--flat[data-bg="amber"] h2{ color:var(--slate); }
+.slide--flat[data-bg="amber"] .lead{ color:rgba(0,30,43,.88); }
+.slide--flat[data-bg="amber"] .lead b{ color:var(--slate); }
+.slide--flat[data-bg="amber"] .qr__link{
+  color:var(--slate);
+  background:rgba(0,30,43,.12);
+}

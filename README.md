@@ -6,7 +6,7 @@ Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, q
 Evento: **Data & AI in Practice**, MongoDB User Group Brasília.
 Sábado, 28 de novembro de 2026, das 09:00 às 12:00, Faculdade CCI.
 Palestrantes: Victor Gomes (PowerComm) e Filipe Neves (Zetti), com **MQL vs SQL**.
-26 slides, previstos para 30 a 40 minutos.
+27 slides, previstos para 30 a 40 minutos.
 
 ## O que tem aqui
 
@@ -19,16 +19,16 @@ palestra-mug-ia/
 │   ├── design-kit/           prints do Design Kit
 │   └── co-speaker/           prints do deck do Filipe
 └── site/
-    ├── index.html            os 26 slides
+    ├── index.html            os 27 slides
     ├── styles.css            sistema visual, tela cheia
     ├── deck.js               navegação e transições
     ├── raffle.js             sorteio ao vivo
-    ├── collector.js          le os comentarios na aba do LinkedIn
     ├── server.py             serve o deck e recebe os participantes
     ├── logo-mongodb*.svg     logo oficial da MongoDB, versão clara e escura
     ├── qr-mugfeedback.svg    QR oficial de feedback (mdb.link/mugfeedback)
     ├── qr-mug-brasilia.svg   QR do grupo (mdb.link/mug-brasilia)
     ├── qr-linkedin.svg       QR do seu LinkedIn
+    ├── qr-skill.svg          QR do Skill Badge (mdb.link/mug-brasilia-skill)
     └── victor-gomes.webp     sua foto, usada no avatar da capa e do fecho
 ```
 
@@ -66,7 +66,7 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 | 9 a 13 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
 | 14 a 16 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, RevOps |
 | 17 a 21 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade e o produto que reage ao contexto |
-| 22 a 26 | Fecho | Cinco coisas para levar, feedback com QR, sorteio e encerramento | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
+| 22 a 27 | Fecho | Cinco coisas para levar, feedback com QR, sorteio e encerramento | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
 
 A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 22 fecha o ciclo em voz alta: a linha de teste da tabela é a etapa 8 da lista do bloco 01, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
 
@@ -113,58 +113,17 @@ Os QR codes já estão prontos e não dependem de internet no dia.
 
 ## Sorteio (slide 25)
 
-O painel está numerado e cada botão faz uma coisa só.
+A lista de participantes é **colada na mão**. Nada de LinkedIn, nada de servidor: você junta os nomes como quiser, inscrição na porta, papel, planilha, e traz para cá.
 
-**1. Cole o link do post e clique em Abrir post.** Só abre o post numa aba nova.
+**Como usar.** Cole a lista no campo, com um nome por linha. O Ctrl+V funciona em qualquer ponto do slide, não precisa clicar no campo antes. Escolha quantos ganhadores e clique em **Sortear**.
 
-**2. Copiar coletor.** Copia o script. Na aba do post, abra o console com F12, cole e dê enter. Ele lê os participantes, mostra quantos achou e os cinco primeiros, e **copia a lista** quando você confirma.
+O campo aceita lista suja: tira numeração como `1)`, marcadores de lista, cabeçalho tipo "Nome", ponto e vírgula no fim e linhas vazias. Nome repetido entra uma vez só, mesmo escrito em caixa diferente.
 
-O botão ao lado, *arrastar p/ favoritos*, é alternativa para os próximos eventos: arraste uma vez para a barra de favoritos e depois é um clique dentro do post.
+Quem já ganhou sai da urna e não volta, nem recarregando a página. **Limpar urna** esvazia a lista, **Zerar sorteados** apaga o histórico e devolve todo mundo.
 
-**3. Traga a lista para cá.** Volte ao deck e dê **Ctrl+V** com o slide aberto, em qualquer lugar da tela. O botão *Colar participantes* faz o mesmo, mas depende de o navegador liberar a leitura da área de transferência, e nem todo navegador libera. O Ctrl+V sempre funciona, porque o texto vem dentro do próprio evento.
+### O slide do Skill Badge
 
-Depois escolha quantos ganhadores e **Sortear**. Quem já ganhou sai da urna e não volta, nem recarregando. **Limpar urna** esvazia a lista, **Zerar sorteados** apaga o histórico.
-
-### Como o coletor lê o post
-
-Ele **não lê a tela**. Em novembro de 2026 o LinkedIn passou a gerar nomes de classe embaralhados (`i87ht3`, `i87mg3` e assim por diante), então todo seletor de CSS quebrou. O coletor pergunta direto para a mesma API interna que a página usa, na própria origem e com a sua sessão:
-
-```
-GET /voyager/api/feed/comments?count=100&q=comments&sortOrder=RELEVANCE&start=0&updateId=activity:<id>
-```
-
-Do JSON ele cruza cada comentário com o perfil de quem comentou e devolve nome limpo. Pagina sozinho, inclui respostas de comentários e **tira você da urna**, já que o dono do post não concorre.
-
-**Qual post ele lê.** Nesta ordem: a URL que você colou no passo 1, que vai embutida no script quando você clica em *Copiar coletor*; depois a URL da aba; depois o urn de atividade que a própria página carrega. Se ainda assim houver dúvida, ele pergunta em vez de chutar.
-
-O LinkedIn usa três formas de id na URL e as três são aceitas: `activity`, `ugcPost` e `share`. A API de comentários entende as duas primeiras. **`share` não funciona**, porque o id de share é diferente do id da atividade e a consulta volta vazia, então nesse caso o coletor troca pelo `activity` que a página carrega.
-
-Um detalhe que custou um erro: a mesma página traz `urn:li:activity:…` e `urn:li:ugcPost:…` do mesmo post. Isso não são dois posts, e a versão anterior desistia achando que eram.
-
-**Reações também entram.** O coletor varre os seis tipos, paginando cada um até o fim, e junta com quem comentou sem repetir ninguém. No post do MUG isso fez a diferença entre 4 e 103 participantes.
-
-Testes feitos:
-
-- Post do FIAP Sports Tech, rodando inclusive de dentro do feed, sem id na URL: 4 comentários lidos, 2 participantes, nenhum lixo de menu.
-- Post do MUG, com 5 comentários e 103 reações: **103 participantes**, sendo 4 de comentário e 99 só de reação, com você removido.
-
-Se um dia voltar um número menor que o esperado, olhe primeiro a versão na janelinha do coletor. Favorito guarda o código do dia em que foi arrastado, então re-copie pelo botão do deck depois de qualquer ajuste.
-
-### Por que a lista vem pela área de transferência
-
-A página do LinkedIn tem Content-Security-Policy que proíbe falar com `localhost`. Testei `fetch`, `XMLHttpRequest` e `fetch` nativo de iframe: os três são bloqueados antes de sair. Não existe jeito de o coletor entregar direto no deck sem desligar proteção do navegador, o que não vale a pena. Daí o clique a mais no passo 3.
-
-O endpoint `/api/raffle` do `server.py` continua existindo e o slide continua escutando, então se um dia o coletor rodar de um contexto sem essa restrição, a lista chega sozinha.
-
-### O slide 1, a abertura do evento
-
-O deck abre com o **slide do evento**, não com a sua palestra: nome do encontro, data, local e os dois palestrantes com foto. Serve para a foto final, quando vocês dois estiverem na frente.
-
-Ele usa a mesma linguagem visual da capa, as faixas diagonais que sobem da esquerda para a direita, em vez de copiar o banner do Luma. A tentativa de reproduzir o banner oficial em código está no histórico do git, e o PNG exportado continua em `research/design-kit/banner-evento-slide24.png`.
-
-Nessa tela o rodapé com a logo e o contador **some sozinho**, para a foto sair limpa. Volta no slide seguinte, e isso é controlado por `data-chrome="off"` na seção.
-
-No fim da palestra, aperte **Home** para voltar nele na hora da foto.
+Logo depois do sorteio vem o slide âmbar com o QR do **mdb.link/mug-brasilia-skill**, e o link escrito embaixo para quem preferir digitar. É o emblema da MongoDB, e o comprovante de horas sai só para quem responder.
 
 ### A tela do pódio
 
