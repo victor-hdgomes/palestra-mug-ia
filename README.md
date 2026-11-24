@@ -64,9 +64,9 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 | 1 a 4 | Abertura | Banner do evento, capa da palestra, quem fala, mapa das quatro áreas |
 | 5 a 8 | **01 Recrutamento e seleção** | A entrevista ganhou uma rodada de IA sem perder a de algoritmo, a prova da Meta com IA do lado e a regra que não mudou: pensar antes de fazer |
 | 9 a 13 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
-| 14 a 16 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, RevOps |
-| 17 a 21 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo, o ciclo de observabilidade e o produto que reage ao contexto |
-| 22 a 27 | Fecho | Cinco coisas para levar, feedback com QR, sorteio e encerramento | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, obrigado e entre na MUG |
+| 14 a 18 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, cobrar por trabalho feito no lugar de acesso, RevOps |
+| 19 a 22 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo e o ciclo de observabilidade |
+| 23 a 27 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, Skill Badge e encerramento |
 
 A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 22 fecha o ciclo em voz alta: a linha de teste da tabela é a etapa 8 da lista do bloco 01, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
 
@@ -107,7 +107,7 @@ Ainda cabe, se você quiser e sobrar tempo: slide de chamada para palestrantes, 
 
 Nada. Todos os marcadores saíram do deck.
 
-Se quiser trazer o dado de horário da sua empresa depois, o lugar natural é o slide **Parar de vender acesso e passar a vender trabalho feito**, logo abaixo do exemplo da saudação do Claude.
+Se quiser trazer o dado de horário da sua empresa depois, o lugar natural é o slide **Parar de vender acesso e passar a vender trabalho feito** (slide 17), logo abaixo do exemplo da saudação do Claude.
 
 Os QR codes já estão prontos e não dependem de internet no dia.
 
