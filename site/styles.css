@@ -1255,3 +1255,36 @@ body.sem-chrome .chrome{ opacity:0; pointer-events:none; }
   color:var(--slate);
   background:rgba(0,30,43,.12);
 }
+
+/* ---------- dois QR lado a lado, para a plateia escanear ---------- */
+.qrduo{ display:flex; gap:calc(2.2*var(--u)); align-items:flex-start; }
+.qrduo figure{
+  display:flex; flex-direction:column; gap:calc(.9*var(--u));
+  align-items:center; text-align:center;
+  width:calc(15.5*var(--u)); flex:none;
+}
+.qrduo img{
+  width:calc(15.5*var(--u)); height:calc(15.5*var(--u));
+  background:var(--white);
+  border-radius:calc(.4*var(--u));
+  padding:calc(.5*var(--u));
+}
+.qrduo figcaption{
+  font-family:var(--font-cond);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.05em;
+  font-size:calc(1.22*var(--u));
+  color:var(--green);
+  line-height:1.2;
+}
+.qrduo figcaption small{
+  display:block;
+  font-family:var(--font-mono);
+  font-weight:400;
+  text-transform:none;
+  letter-spacing:0;
+  font-size:calc(.82*var(--u));
+  color:var(--muted);
+  margin-top:.35em;
+}
