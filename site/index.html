@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Gothic&family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=35">
+<link rel="stylesheet" href="styles.css?v=37">
 </head>
 <body>
 
@@ -143,6 +143,464 @@
     <i style="--c:var(--lime);     --x:74%; --y:-10%;--w:30%;--h:150%;--r:-18deg;--d:.33s"></i>
   </div>
   <div class="cover__body">
+    <p class="eyebrow" data-anim>MongoDB User Group, Brasília &nbsp;|&nbsp; Faculdade CCI, 28 de novembro</p>
+    <h1 class="display" data-anim>MQL<br>vs SQL</h1>
+    <p class="cover__sub" data-anim>Pensando diferente sobre dados</p>
+    <div class="speaker" data-anim>
+      <span class="speaker__avatar speaker__avatar--fit"><img src="foto-filipe.png" alt="Filipe Neves"></span>
+      <span>
+        <b>Filipe Neves</b>
+        <small>Líder da MUG Brasília &nbsp;·&nbsp; Software Engineer, Zetti</small>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Agenda</h2>
+  <ol class="agenda">
+    <li data-anim><span>01</span><b>Dois jeitos de pensar</b><small>a mesma informação guardada de duas formas, e o que cada forma cobra depois.</small></li>
+    <li data-anim><span>02</span><b>MQL na prática</b><small>consulta, operador, array, agregação e atualização, sempre lado a lado com SQL.</small></li>
+    <li data-anim><span>03</span><b>Modelagem</b><small>embutir ou referenciar, e por que schema flexível não quer dizer sem schema.</small></li>
+    <li data-anim><span>04</span><b>Quando usar cada um</b><small>onde cada banco brilha, e a pergunta que decide.</small></li>
+  </ol>
+</section>
+
+<!-- 9 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>Quem sou eu</h2>
+  <div class="split split--eu">
+    <div data-anim>
+      <ul class="dash">
+        <li><b>Líder da MUG Brasília</b></li>
+        <li>Mais de <b>7 anos</b> de experiência, arquiteto de software</li>
+        <li><b>Certificado MongoDB</b> e palestrante</li>
+        <li>Autor sobre <b>MongoDB com C#</b></li>
+        <li>Mentor de desenvolvedores</li>
+        <li>dev.to/<b>filipe_neves</b></li>
+      </ul>
+    </div>
+    <figure class="retrato" data-anim>
+      <img src="foto-filipe.png" alt="Filipe Neves">
+      <figcaption>Filipe Neves<small>Líder da MUG Brasília</small></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide slide--section" data-kind="section" data-bg="amber" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>01</span>
+    <h2 class="section__title" data-anim>Dois jeitos<br>de pensar</h2>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="slide slide--cover" data-kind="cover" data-bg="slate" data-tr="expand">
+  <div class="cover__art" aria-hidden="true">
+    <i style="--c:var(--green-800);--x:-4%; --y:14%; --w:32%;--h:150%;--r:16deg;--d:.05s"></i>
+    <i style="--c:var(--green-700);--x:18%; --y:22%; --w:24%;--h:160%;--r:16deg;--d:.12s"></i>
+    <i style="--c:var(--green-600);--x:36%; --y:12%; --w:22%;--h:150%;--r:16deg;--d:.19s"></i>
+    <i style="--c:var(--green);    --x:56%; --y:24%; --w:26%;--h:170%;--r:16deg;--d:.26s"></i>
+    <i style="--c:var(--lime);     --x:78%; --y:10%; --w:30%;--h:150%;--r:16deg;--d:.33s"></i>
+  </div>
+  <div class="cover__body">
+    <p class="eyebrow" data-anim>01 &nbsp;·&nbsp; Dois jeitos de pensar</p>
+    <h1 class="display" data-anim>Como você<br>guardaria um<br>pedido de<br>delivery?</h1>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>O jeito SQL: separar e relacionar</h2>
+  <div class="tboxes" data-anim>
+    <div class="tbox">
+      <h4>clientes</h4>
+      <ul>
+        <li>id <span>PK</span></li>
+        <li>nome</li>
+        <li>email</li>
+      </ul>
+    </div>
+    <div class="tbox">
+      <h4>pedidos</h4>
+      <ul>
+        <li>id <span>PK</span></li>
+        <li>cliente_id <span>FK</span></li>
+        <li>restaurante</li>
+        <li>status</li>
+        <li>cidade</li>
+        <li>total</li>
+        <li>criado_em</li>
+      </ul>
+    </div>
+    <div class="tbox">
+      <h4>itens_pedido</h4>
+      <ul>
+        <li>id <span>PK</span></li>
+        <li>pedido_id <span>FK</span></li>
+        <li>produto</li>
+        <li>qtd</li>
+        <li>preco</li>
+      </ul>
+    </div>
+  </div>
+  <ul class="dash" data-anim>
+    <li>Cada informação em um só lugar, que é a <b>normalização</b></li>
+    <li>Para mostrar um pedido na tela: <b>JOIN de 3 tabelas</b></li>
+  </ul>
+</section>
+
+<!-- 13 -->
+<section class="slide slide--cod" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>O jeito MongoDB: um documento</h2>
+  <div class="split split--wide">
+    <div class="cod cod--mql cod--full" data-anim>
+      <pre>{
+  _id: <b>ObjectId</b>(<i>"..."</i>),
+  cliente: { nome: <i>"Ana"</i>, email: <i>"ana@email.com"</i> },
+  restaurante: <i>"Pizzaria do Lago"</i>,
+  status: <i>"entregue"</i>,
+  endereco: { bairro: <i>"Asa Norte"</i>, cidade: <i>"Brasília"</i> },
+  itens: [
+    { produto: <i>"Pizza Margherita"</i>, qtd: <i>1</i>, preco: <i>49.9</i> },
+    { produto: <i>"Refrigerante"</i>,     qtd: <i>2</i>, preco: <i>7.5</i> }
+  ],
+  total: <i>64.9</i>,
+  criadoEm: <b>ISODate</b>(<i>"2026-11-12T19:30:00Z"</i>)
+}</pre>
+    </div>
+    <div data-anim>
+      <div class="stats stats--stack">
+        <div class="stat"><b>1</b><small>leitura para mostrar o pedido inteiro na tela</small></div>
+        <div class="stat stat--accent"><b>0</b><small>JOINs</small></div>
+      </div>
+      <p class="lead lead--accent">Dados que são lidos juntos ficam juntos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Dicionário de bolso</h2>
+  <table class="tbl" data-anim>
+    <thead><tr><th>SQL</th><th>MongoDB</th></tr></thead>
+    <tbody>
+      <tr><td>Banco</td><td>Banco</td></tr>
+      <tr><td>Tabela</td><td>Coleção</td></tr>
+      <tr><td>Linha</td><td>Documento</td></tr>
+      <tr><td>Coluna</td><td>Campo</td></tr>
+      <tr><td>JOIN</td><td>Documento embutido ou <code>$lookup</code></td></tr>
+      <tr><td>GROUP BY</td><td><code>$group</code>, dentro do pipeline de agregação</td></tr>
+      <tr><td>Schema fixo</td><td>Schema flexível, com validação opcional</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 15 -->
+<section class="slide slide--section" data-kind="section" data-bg="orange" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>02</span>
+    <h2 class="section__title" data-anim>MQL<br>na prática</h2>
+  </div>
+</section>
+
+<!-- 16 -->
+<section class="slide slide--cod" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Buscar dados: SELECT contra find()</h2>
+  <p class="lead" data-anim>Filtro e projeção são documentos. A consulta tem o mesmo formato dos dados.</p>
+  <div class="vs" data-anim>
+    <div class="cod">
+      <span class="cod__tag">SQL</span>
+      <pre><em>SELECT</em> restaurante, total
+<em>FROM</em> pedidos
+<em>WHERE</em> cidade = <i>'Brasília'</i>
+  <em>AND</em> total &gt;= <i>50</i>
+<em>ORDER BY</em> total <em>DESC</em>
+<em>LIMIT</em> <i>10</i>;</pre>
+    </div>
+    <div class="cod cod--mql">
+      <span class="cod__tag">MQL</span>
+      <pre>db.pedidos.<b>find</b>(
+  { <i>"endereco.cidade"</i>: <i>"Brasília"</i>,
+    total: { <b>$gte</b>: <i>50</i> } },
+  { restaurante: <i>1</i>, total: <i>1</i>, _id: <i>0</i> }
+).<b>sort</b>({ total: <i>-1</i> }).<b>limit</b>(<i>10</i>)</pre>
+    </div>
+  </div>
+  <p class="lead lead--accent" data-anim>A notação de ponto, <b>"endereco.cidade"</b>, entra no subdocumento sem JOIN.</p>
+</section>
+
+<!-- 17 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Operadores</h2>
+  <p class="lead" data-anim>Não precisa decorar. O padrão é sempre <b>{ campo: { $operador: valor } }</b>.</p>
+  <table class="tbl" data-anim>
+    <thead><tr><th>SQL</th><th>MQL</th></tr></thead>
+    <tbody>
+      <tr><td><code>=</code></td><td><code>{ campo: valor }</code></td></tr>
+      <tr><td><code>&lt;&gt;</code></td><td><code>$ne</code></td></tr>
+      <tr><td><code>&gt;</code> <code>&gt;=</code> <code>&lt;</code> <code>&lt;=</code></td><td><code>$gt</code> <code>$gte</code> <code>$lt</code> <code>$lte</code></td></tr>
+      <tr><td><code>IN (...)</code></td><td><code>$in: [...]</code></td></tr>
+      <tr><td><code>AND</code> / <code>OR</code></td><td>implícito / <code>$or: [...]</code></td></tr>
+      <tr><td><code>LIKE 'Pizza%'</code></td><td><code>$regex: "^Pizza"</code></td></tr>
+      <tr><td><code>IS NULL</code></td><td><code>campo: null</code> ou <code>$exists: false</code></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 18 -->
+<section class="slide slide--cod" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>Dentro de arrays, sem JOIN</h2>
+  <p class="lead" data-anim>Os itens moram dentro do pedido. Filtrar por eles é só um caminho.</p>
+  <div class="vs" data-anim>
+    <div class="cod">
+      <span class="cod__tag">SQL</span>
+      <pre><em>SELECT DISTINCT</em> p.id
+<em>FROM</em> pedidos p
+<em>JOIN</em> itens_pedido i
+  <em>ON</em> i.pedido_id = p.id
+<em>WHERE</em> i.produto = <i>'Pizza Margherita'</i>;</pre>
+    </div>
+    <div class="cod cod--mql">
+      <span class="cod__tag">MQL</span>
+      <pre>db.pedidos.<b>find</b>({
+  <i>"itens.produto"</i>: <i>"Pizza Margherita"</i>
+})</pre>
+    </div>
+  </div>
+  <p class="lead lead--accent" data-anim>Mesmo resultado, sem JOIN: os itens já estão dentro do pedido.</p>
+</section>
+
+<!-- 19 -->
+<section class="slide slide--cod" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Agregação: GROUP BY contra pipeline</h2>
+  <p class="lead" data-anim>No pipeline, a ordem em que você lê é a ordem em que acontece.</p>
+  <div class="vs" data-anim>
+    <div class="cod">
+      <span class="cod__tag">SQL</span>
+      <pre><em>SELECT</em> restaurante,
+       <em>SUM</em>(total) <em>AS</em> faturamento,
+       <em>COUNT</em>(*)     <em>AS</em> pedidos
+<em>FROM</em> pedidos
+<em>WHERE</em> status = <i>'entregue'</i>
+<em>GROUP BY</em> restaurante
+<em>HAVING</em> <em>COUNT</em>(*) &gt;= <i>10</i>
+<em>ORDER BY</em> faturamento <em>DESC</em>;</pre>
+    </div>
+    <div class="cod cod--mql">
+      <span class="cod__tag">MQL</span>
+      <pre>db.pedidos.<b>aggregate</b>([
+  { <b>$match</b>: { status: <i>"entregue"</i> } },
+  { <b>$group</b>: {
+      _id: <i>"$restaurante"</i>,
+      faturamento: { <b>$sum</b>: <i>"$total"</i> },
+      pedidos:     { <b>$sum</b>: <i>1</i> } } },
+  { <b>$match</b>: { pedidos: { <b>$gte</b>: <i>10</i> } } },
+  { <b>$sort</b>: { faturamento: <i>-1</i> } }
+])</pre>
+    </div>
+  </div>
+  <div class="flow" data-anim>
+    <span class="is-on">$match</span><em>&rarr;</em>
+    <span class="is-on">$group</span><em>&rarr;</em>
+    <span class="is-on">$match</span><em>&rarr;</em>
+    <span class="is-on">$sort</span>
+  </div>
+</section>
+
+<!-- 20 -->
+<section class="slide slide--cod" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>E o JOIN? $lookup</h2>
+  <p class="lead" data-anim>Existe e funciona. Mas se você usa <b>$lookup</b> em toda consulta, revise o modelo.</p>
+  <div class="vs" data-anim>
+    <div class="cod">
+      <span class="cod__tag">SQL</span>
+      <pre><em>SELECT</em> p.*, r.nota
+<em>FROM</em> pedidos p
+<em>JOIN</em> restaurantes r
+  <em>ON</em> r.nome = p.restaurante;</pre>
+    </div>
+    <div class="cod cod--mql">
+      <span class="cod__tag">MQL</span>
+      <pre>db.pedidos.<b>aggregate</b>([
+  { <b>$lookup</b>: {
+      from:         <i>"restaurantes"</i>,
+      localField:   <i>"restaurante"</i>,
+      foreignField: <i>"nome"</i>,
+      as:           <i>"dadosRestaurante"</i> } }
+])</pre>
+    </div>
+  </div>
+  <p class="lead lead--accent" data-anim>Alternativa: guardar no pedido só o que a tela usa do restaurante, como nome e nota.</p>
+</section>
+
+<!-- 21 -->
+<section class="slide slide--cod" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>Atualizar sem transação</h2>
+  <p class="lead" data-anim>Adicionar uma sobremesa ao pedido. Operações em um único documento são atômicas.</p>
+  <div class="vs" data-anim>
+    <div class="cod">
+      <span class="cod__tag">SQL</span>
+      <pre><em>BEGIN</em>;
+<em>INSERT INTO</em> itens_pedido
+  (pedido_id, produto, qtd, preco)
+<em>VALUES</em> (<i>42</i>, <i>'Brownie'</i>, <i>1</i>, <i>12.0</i>);
+<em>UPDATE</em> pedidos
+   <em>SET</em> total = total + <i>12.0</i>
+ <em>WHERE</em> id = <i>42</i>;
+<em>COMMIT</em>;</pre>
+    </div>
+    <div class="cod cod--mql">
+      <span class="cod__tag">MQL</span>
+      <pre>db.pedidos.<b>updateOne</b>(
+  { _id: pedidoId },
+  { <b>$push</b>: { itens: { produto: <i>"Brownie"</i>,
+                       qtd: <i>1</i>, preco: <i>12.0</i> } },
+    <b>$inc</b>:  { total: <i>12.0</i> } }
+)</pre>
+    </div>
+  </div>
+  <p class="lead lead--accent" data-anim>Sem BEGIN e sem COMMIT: o item e o total mudam juntos, no mesmo documento.</p>
+</section>
+
+<!-- 22 -->
+<section class="slide slide--section" data-kind="section" data-bg="green" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>03</span>
+    <h2 class="section__title" data-anim>Modelagem</h2>
+  </div>
+</section>
+
+<!-- 23 -->
+<section class="slide slide--cover" data-kind="cover" data-bg="slate" data-tr="expand">
+  <div class="cover__art" aria-hidden="true">
+    <i style="--c:var(--green-800);--x:-6%; --y:18%; --w:34%;--h:140%;--r:20deg;--d:.05s"></i>
+    <i style="--c:var(--green-700);--x:16%; --y:26%; --w:26%;--h:140%;--r:20deg;--d:.12s"></i>
+    <i style="--c:var(--green-600);--x:36%; --y:16%; --w:24%;--h:150%;--r:20deg;--d:.19s"></i>
+    <i style="--c:var(--green);    --x:56%; --y:28%; --w:26%;--h:150%;--r:20deg;--d:.26s"></i>
+    <i style="--c:var(--lime);     --x:78%; --y:12%; --w:30%;--h:150%;--r:20deg;--d:.33s"></i>
+  </div>
+  <div class="cover__body">
+    <p class="eyebrow" data-anim>A regra de ouro da modelagem no MongoDB</p>
+    <h1 class="display" data-anim>Modele pelo<br>jeito que a<br>aplicação usa<br>os dados</h1>
+    <p class="cover__sub" data-anim>E não pelo jeito que os dados são.</p>
+  </div>
+</section>
+
+<!-- 24 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Embutir ou referenciar?</h2>
+  <div class="split">
+    <div data-anim>
+      <h3 class="mini">Embutir quando</h3>
+      <ul class="dash">
+        <li>os dados são <b>lidos juntos</b></li>
+        <li>a relação é de <b>1 para poucos</b></li>
+        <li>o filho não existe sem o pai, como os itens do pedido</li>
+      </ul>
+    </div>
+    <div data-anim>
+      <h3 class="mini">Referenciar quando</h3>
+      <ul class="dash">
+        <li>o dado é <b>acessado sozinho</b></li>
+        <li>a relação <b>cresce sem limite</b>, como avaliações e logs</li>
+        <li>é muitos para muitos</li>
+        <li>o documento chegaria perto do limite de <b>16 MB</b></li>
+      </ul>
+    </div>
+  </div>
+  <p class="pull" data-anim>Itens do pedido: embute. Avaliações de um restaurante, que podem ser milhares: referencia.</p>
+</section>
+
+<!-- 25 -->
+<section class="slide slide--cod" data-kind="content" data-bg="slate" data-tr="push">
+  <h2 data-anim>"MongoDB não tem schema" é mito</h2>
+  <div class="split split--wide">
+    <div class="cod cod--mql cod--full" data-anim>
+      <pre>db.<b>createCollection</b>(<i>"pedidos"</i>, {
+  validator: { <b>$jsonSchema</b>: {
+    bsonType: <i>"object"</i>,
+    required: [<i>"cliente"</i>, <i>"itens"</i>, <i>"total"</i>],
+    properties: {
+      total: { bsonType: <i>"number"</i>, minimum: <i>0</i> }
+    }
+  } }
+})</pre>
+    </div>
+    <div data-anim>
+      <h3 class="mini">Schema flexível, não ausente</h3>
+      <p class="lead">Você decide o quanto validar.</p>
+      <p class="lead lead--accent">A flexibilidade serve para evoluir sem migração dolorosa. Não serve para virar bagunça.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 26 -->
+<section class="slide slide--section" data-kind="section" data-bg="amber" data-tr="panels">
+  <div class="section__inner">
+    <span class="section__num" data-anim>04</span>
+    <h2 class="section__title" data-anim>Conclusão</h2>
+  </div>
+</section>
+
+<!-- 27 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Quando usar cada um</h2>
+  <p class="lead" data-anim>Os dois têm índice, agregação e transação ACID. A pergunta certa é outra: <b>como a minha aplicação usa os dados?</b></p>
+  <div class="split">
+    <div data-anim>
+      <h3 class="mini">SQL brilha quando</h3>
+      <ul class="dash">
+        <li>há muitas entidades com <b>relações complexas</b></li>
+        <li>as consultas são imprevisíveis, como relatório ad hoc</li>
+        <li>o schema é <b>estável e muito regulado</b></li>
+      </ul>
+    </div>
+    <div data-anim>
+      <h3 class="mini">MongoDB brilha quando</h3>
+      <ul class="dash">
+        <li>os dados têm formato <b>variável ou que evolui</b></li>
+        <li>a leitura é por agregado, como o pedido inteiro ou o perfil</li>
+        <li>é preciso <b>escalar horizontalmente</b></li>
+        <li>o JSON vai da API ao banco sem tradução</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 28 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Três ideias para levar</h2>
+  <div class="loop loop--3" data-anim>
+    <div><span>1</span><b>Pergunte pelo uso</b><small>SQL pergunta como os dados se relacionam. MongoDB pergunta como a aplicação usa os dados</small></div>
+    <div><span>2</span><b>MQL é JSON</b><small>a consulta tem o mesmo formato dos dados, então o que você lê é o que você guarda</small></div>
+    <div><span>3</span><b>Pense em pipeline</b><small>cada estágio transforma o resultado do anterior, na ordem em que está escrito</small></div>
+  </div>
+</section>
+
+<!-- 29 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
+  <h2 data-anim>Comece agora</h2>
+  <div class="loop loop--3" data-anim>
+    <div><span>1</span><b>MongoDB Atlas</b><small>crie um cluster gratuito M0 em minutos</small></div>
+    <div><span>2</span><b>MongoDB University</b><small>cursos gratuitos em learn.mongodb.com</small></div>
+    <div><span>3</span><b>Pratique</b><small>rode os exemplos de hoje no mongosh ou no Compass</small></div>
+  </div>
+  <p class="lead lead--accent" data-anim>O artigo com o caso da barra de busca está em <b>dev.to/filipe_neves</b>.</p>
+</section>
+
+<!-- 30 -->
+<section class="slide slide--cover" data-kind="cover" data-bg="slate" data-tr="expand">
+  <div class="cover__art" aria-hidden="true">
+    <i style="--c:var(--green-800);--x:2%;  --y:-18%;--w:34%;--h:150%;--r:-18deg;--d:.05s"></i>
+    <i style="--c:var(--green-700);--x:22%; --y:-24%;--w:24%;--h:160%;--r:-18deg;--d:.12s"></i>
+    <i style="--c:var(--green-600);--x:38%; --y:-14%;--w:22%;--h:150%;--r:-18deg;--d:.19s"></i>
+    <i style="--c:var(--green);    --x:54%; --y:-26%;--w:26%;--h:170%;--r:-18deg;--d:.26s"></i>
+    <i style="--c:var(--lime);     --x:74%; --y:-10%;--w:30%;--h:150%;--r:-18deg;--d:.33s"></i>
+  </div>
+  <div class="cover__body">
     <p class="eyebrow" data-anim>MongoDB User Group, Brasília &nbsp;|&nbsp; Data &amp; AI in Practice<br>Sábado, 28 de novembro de 2026 &nbsp;|&nbsp; 09:00 às 12:00 &nbsp;|&nbsp; Faculdade CCI</p>
     <h1 class="display" data-anim>Como as<br>empresas estão<br>usando IA hoje</h1>
     <p class="cover__sub" data-anim>Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, que profissional elas procuram e o que ainda não conseguem provar</p>
@@ -156,7 +614,7 @@
   </div>
 </section>
 
-<!-- 8 -->
+<!-- 31 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="push">
   <h2 data-anim>Quem fala com vocês</h2>
   <div class="split split--eu">
@@ -176,7 +634,7 @@
   </div>
 </section>
 
-<!-- 9 -->
+<!-- 32 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>Por onde a IA entrou nas empresas</h2>
   <ol class="agenda">
@@ -187,7 +645,7 @@
   </ol>
 </section>
 
-<!-- 10 -->
+<!-- 33 -->
 <section class="slide slide--section" data-kind="section" data-bg="amber" data-tr="panels">
   <div class="section__inner">
     <span class="section__num" data-anim>01</span>
@@ -195,7 +653,7 @@
   </div>
 </section>
 
-<!-- 11 -->
+<!-- 34 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
   <h2 data-anim>A entrevista mudou de forma, não de régua</h2>
   <div class="stats">
@@ -207,7 +665,7 @@
   <p class="src" data-anim>Interview Query, "Tech Interviews Got Harder in 2026", relatos de candidatos. Movimento do remoto para o presencial: "10 Conceitos de Backend Que Toda Entrevista Cobra", YouTube, novembro de 2026.</p>
 </section>
 
-<!-- 12 -->
+<!-- 35 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="push">
   <h2 data-anim>A prova da Meta com IA do lado</h2>
   <div class="split split--wide">
@@ -234,7 +692,7 @@
   </div>
 </section>
 
-<!-- 13 -->
+<!-- 36 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="push">
   <h2 data-anim>A regra que não mudou</h2>
   <p class="hero-line" data-anim>Pensar <b>antes</b> de fazer.</p>
@@ -243,7 +701,7 @@
   <p class="lead lead--accent" data-anim>Um candidato aprovado resumiu assim: <b>você sempre precisa estar no controle</b>. E o fecho do vídeo é ainda mais direto: se você é só uma interface que faz prompt, a empresa não precisa te contratar.</p>
 </section>
 
-<!-- 14 -->
+<!-- 37 -->
 <section class="slide slide--section" data-kind="section" data-bg="orange" data-tr="panels">
   <div class="section__inner">
     <span class="section__num" data-anim>02</span>
@@ -251,7 +709,7 @@
   </div>
 </section>
 
-<!-- 15 -->
+<!-- 38 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
   <h2 data-anim>A empresa está ficando mais horizontal</h2>
   <div class="stats">
@@ -264,7 +722,7 @@
   <p class="src" data-anim>Gallup, janeiro de 2026 · Fortune, março de 2026, sobre a Meta · Newsweek citando caso da Harvard Business School, sobre a Amazon · Riviera Partners, sobre os riscos.</p>
 </section>
 
-<!-- 16 -->
+<!-- 39 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>Três caminhos, e o do meio encolheu</h2>
   <div class="cards3">
@@ -287,7 +745,7 @@
   <p class="lead lead--accent" data-anim>A carreira em Y parou de ser benefício de empresa grande e virou <b>consequência estrutural</b>. Quando some a camada do meio, os dois lados precisam aguentar mais peso.</p>
 </section>
 
-<!-- 17 -->
+<!-- 40 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
   <h2 data-anim>Tipagem voltou a crescer, e não por moda</h2>
   <div class="split split--wide">
@@ -306,7 +764,7 @@
   </div>
 </section>
 
-<!-- 18 -->
+<!-- 41 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="bars">
   <h2 data-anim>Teste virou o gargalo, e tem número</h2>
   <div class="stats">
@@ -319,7 +777,7 @@
   <p class="src" data-anim>DORA 2025 · CircleCI State of Software 2026, lido pela Thoughtworks · DeviQA, 300 QA engineers: 52% relatam mais bugs e 58% mais carga de teste, com viés de fornecedor de QA.</p>
 </section>
 
-<!-- 19 -->
+<!-- 42 -->
 <section class="slide slide--section" data-kind="section" data-bg="green" data-tr="panels">
   <div class="section__inner">
     <span class="section__num" data-anim>03</span>
@@ -327,7 +785,7 @@
   </div>
 </section>
 
-<!-- 20 -->
+<!-- 43 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>Onde a IA entra no OKR e no KPI</h2>
   <table class="tbl" data-anim>
@@ -342,7 +800,7 @@
   <p class="lead" data-anim>O que Andy Grove criou no Intel em 1983 não foi a meta, foi a <b>evidência obrigatória</b>. O KR existe para ninguém poder dizer que foi bem sem número. Com IA isso vale dobrado, porque a sensação de que está bom chega antes do dado.</p>
 </section>
 
-<!-- 21 -->
+<!-- 44 -->
 <section class="slide slide--bowtie" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>O funil não acaba na venda</h2>
   <div class="bowtie" data-anim>
@@ -389,7 +847,7 @@
   </div>
 </section>
 
-<!-- 22 -->
+<!-- 45 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="push">
   <h2 data-anim>Parar de vender acesso e passar a vender trabalho feito</h2>
   <div class="split split--wide">
@@ -407,7 +865,7 @@
   </div>
 </section>
 
-<!-- 23 -->
+<!-- 46 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>RevOps: onde a IA encosta na receita</h2>
   <table class="tbl" data-anim>
@@ -426,7 +884,7 @@
   <p class="lead lead--accent" data-anim>Esses dois números juntos são a palestra inteira. A empresa aprendeu a <b>entregar</b> IA e ainda não aprendeu a <b>medir</b> IA.</p>
 </section>
 
-<!-- 24 -->
+<!-- 47 -->
 <section class="slide slide--section" data-kind="section" data-bg="cream" data-tr="panels">
   <div class="section__inner">
     <span class="section__num" data-anim>04</span>
@@ -434,7 +892,7 @@
   </div>
 </section>
 
-<!-- 25 -->
+<!-- 48 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>O que muda quando a saída deixa de ser previsível</h2>
   <table class="tbl tbl--compact" data-anim>
@@ -451,7 +909,7 @@
   <p class="lead lead--accent" data-anim>Repare que a linha do teste é exatamente o que a entrevista passou a cobrar. O que perguntam hoje é justamente o que a empresa ainda não sabe fazer.</p>
 </section>
 
-<!-- 26 -->
+<!-- 49 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="push">
   <h2 data-anim>Como avaliam as empresas que conseguem provar</h2>
   <div class="cards3">
@@ -475,7 +933,7 @@
   <p class="src" data-anim>Prática documentada por Langfuse e Arize. Valide o juiz contra nota humana antes de usá-lo para liberar deploy.</p>
 </section>
 
-<!-- 27 -->
+<!-- 50 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>O ciclo que sustenta isso em produção</h2>
   <div class="cards4">
@@ -488,7 +946,7 @@
   <p class="lead lead--accent" data-anim>Os nomes vão mudar. A divisão não: um lugar para construir, um para julgar, um para vigiar. Quem só tem o primeiro tem protótipo.</p>
 </section>
 
-<!-- 28 -->
+<!-- 51 -->
 <section class="slide" data-kind="content" data-bg="slate" data-tr="rows">
   <h2 data-anim>Cinco coisas para levar</h2>
   <ol class="agenda agenda--take">
@@ -500,7 +958,27 @@
   </ol>
 </section>
 
-<!-- 29 -->
+<!-- 52 -->
+<section class="slide" data-kind="content" data-bg="slate" data-tr="panels">
+  <h2 data-anim>Participe da MUG</h2>
+  <p class="lead" data-anim>Os três canais oficiais da MongoDB para quem quer entrar no próximo encontro, falar nele ou receber um.</p>
+  <div class="qrduo qrduo--3" data-anim>
+    <figure>
+      <img src="qr-speakercall.svg" alt="QR code da chamada para palestrantes">
+      <figcaption>Quero palestrar<small>mdb.link/mug-speakercall</small></figcaption>
+    </figure>
+    <figure>
+      <img src="qr-venuecall.svg" alt="QR code da chamada para espaços">
+      <figcaption>Tenho um espaço<small>mdb.link/mug-venuecall</small></figcaption>
+    </figure>
+    <figure>
+      <img src="qr-usergroups.svg" alt="QR code dos User Groups da MongoDB">
+      <figcaption>User Groups<small>mdb.link/usergroups</small></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 53 -->
 <section class="slide slide--flat" data-kind="content" data-bg="green" data-tr="panels">
   <h2 data-anim>E aí, como foi?</h2>
   <div class="qr">
@@ -515,7 +993,7 @@
   </div>
 </section>
 
-<!-- 30 -->
+<!-- 54 -->
 <section class="slide slide--raffle" data-kind="content" data-bg="slate" data-tr="expand">
   <h2 data-anim>Sorteio</h2>
   <p class="raffle__regra" data-anim>Na urna entra quem se registrou. Quem já ganhou sai da lista.</p>
@@ -547,7 +1025,7 @@
   </div>
 </section>
 
-<!-- 31 -->
+<!-- 55 -->
 <section class="slide slide--flat" data-kind="content" data-bg="amber" data-tr="panels">
   <h2 data-anim>Leve o Skill Badge da MongoDB</h2>
   <div class="qr">
@@ -562,7 +1040,7 @@
   </div>
 </section>
 
-<!-- 32 -->
+<!-- 56 -->
 <section class="slide slide--cover slide--end" data-kind="cover" data-bg="slate" data-tr="expand">
   <div class="cover__art cover__art--end" aria-hidden="true">
     <i style="--c:var(--green-800);--x:-6%; --y:20%; --w:36%;--h:140%;--r:22deg;--d:.05s"></i>
@@ -607,7 +1085,7 @@
   </div>
   <div class="chrome__nav">
     <button id="prev" aria-label="Slide anterior">&larr;</button>
-    <span class="counter"><b id="cur">1</b>/<span id="total">32</span></span>
+    <span class="counter"><b id="cur">1</b>/<span id="total">56</span></span>
     <button id="next" aria-label="Próximo slide">&rarr;</button>
   </div>
 </footer>

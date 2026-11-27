@@ -6,7 +6,7 @@ Da etapa do processo seletivo até a linha de receita: o que elas já mudaram, q
 Evento: **Data & AI in Practice**, MongoDB User Group Brasília.
 Sábado, 28 de novembro de 2026, das 09:00 às 12:00, Faculdade CCI.
 Palestrantes: Victor Gomes (PowerComm) e Filipe Neves (Zetti), com **MQL vs SQL**.
-32 slides: 5 de abertura da comunidade e 27 da palestra, previstos para 30 a 40 minutos.
+56 slides, a manhã inteira em um arquivo só: abertura da comunidade, a palestra do Filipe sobre MQL e SQL, a palestra sobre IA e o fecho compartilhado.
 
 ## O que tem aqui
 
@@ -19,7 +19,7 @@ palestra-mug-ia/
 │   ├── design-kit/           prints do Design Kit
 │   └── co-speaker/           prints do deck do Filipe
 └── site/
-    ├── index.html            os 32 slides
+    ├── index.html            os 56 slides
     ├── styles.css            sistema visual, tela cheia
     ├── deck.js               navegação e transições
     ├── raffle.js             sorteio ao vivo
@@ -30,6 +30,9 @@ palestra-mug-ia/
     ├── qr-linkedin.svg       QR do seu LinkedIn
     ├── qr-skill.svg          QR do Skill Badge (mdb.link/mug-brasilia-skill)
     ├── qr-whatsapp.svg       QR do grupo de WhatsApp da MUG
+    ├── qr-speakercall.svg    QR da chamada para palestrantes
+    ├── qr-venuecall.svg      QR da chamada para espaços
+    ├── qr-usergroups.svg     QR dos User Groups da MongoDB
     └── victor-gomes.webp     sua foto, usada no avatar da capa e do fecho
 ```
 
@@ -64,14 +67,15 @@ Uma pergunta só: **onde a IA já entrou nas empresas e o que elas conseguem pro
 |---|---|---|
 | 1 | Banner do evento | Abre a manhã, antes de qualquer fala |
 | 2 a 6 | **MUG Brasília** | O que é um MUG, o grupo em 2026, como ajudar a construir e a mudança do Meetup para o Luma |
-| 7 a 9 | Abertura da palestra | Capa, quem fala, mapa das quatro áreas |
-| 10 a 13 | **01 Recrutamento e seleção** | A entrevista ganhou uma rodada de IA sem perder a de algoritmo, a prova da Meta com IA do lado e a regra que não mudou: pensar antes de fazer |
-| 14 a 18 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
-| 19 a 23 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, cobrar por trabalho feito no lugar de acesso, RevOps |
-| 24 a 27 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo e o ciclo de observabilidade |
-| 28 a 32 | Fecho | Cinco coisas para levar, feedback oficial com QR, sorteio ao vivo, Skill Badge e encerramento |
+| 7 a 29 | **MQL vs SQL**, Filipe Neves | Dois jeitos de guardar o mesmo pedido, MQL lado a lado com SQL, modelagem e quando usar cada banco |
+| 30 a 32 | Abertura da palestra sobre IA | Capa, quem fala, mapa das quatro áreas |
+| 33 a 36 | **01 Recrutamento e seleção** | A entrevista ganhou uma rodada de IA sem perder a de algoritmo, a prova da Meta com IA do lado e a regra que não mudou: pensar antes de fazer |
+| 37 a 41 | **02 Engenharia** | Span por gestor subindo, a camada do meio encolhendo, os três caminhos de carreira, tipagem voltando e teste virando gargalo |
+| 42 a 46 | **03 Produto e receita** | OKR e KPI com IA dentro, a gravata-borboleta do ciclo de receita, cobrar por trabalho feito no lugar de acesso, RevOps |
+| 47 a 50 | **04 Operação e qualidade** | Software contra agente, as três formas de avaliar, o dataset como ativo e o ciclo de observabilidade |
+| 51 a 56 | Fecho compartilhado | Cinco coisas para levar, participe da MUG com QR, feedback oficial, sorteio ao vivo, Skill Badge e encerramento |
 
-A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 25 fecha o ciclo em voz alta: a linha de teste da tabela é o que a entrevista do bloco 01 passou a cobrar, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
+A costura entre os blocos é a mesma frase dita de formas diferentes: **quando fica difícil julgar a saída, conserte o instrumento de medida**. Ela aparece na rubrica da entrevista, no grupo de controle do experimento e no dataset de avaliação. O slide 48 fecha o ciclo em voz alta: a linha de teste da tabela é o que a entrevista do bloco 01 passou a cobrar, ou seja, a entrevista cobra hoje o que a empresa ainda não sabe fazer.
 
 ## Abertura da comunidade (slides 2 a 6)
 
@@ -88,6 +92,27 @@ Cinco slides antes da palestra, para apresentar o grupo a quem chegou pela prime
 A mudança de plataforma é o ponto do bloco. `mdb.link/mug-brasilia` já redireciona para `luma.com/mug-brasilia`, então o QR que já existia continua valendo. O segundo QR leva ao grupo de WhatsApp.
 
 Os números dos encontros vêm do Meetup e do Luma do grupo, novembro de 2026. A contagem de 517 membros ficou no Meetup e aparece no slide 6 como motivo para entrar no Luma, não como número do grupo hoje.
+
+## MQL vs SQL, a palestra do Filipe (slides 7 a 29)
+
+Veio do deck `MQL_VS_SQL`, que o Filipe pediu para juntar com o desta palestra, e foi reescrito no sistema visual daqui. O exemplo que atravessa o bloco é um pedido de delivery, guardado dos dois jeitos.
+
+| Slides | O que tem |
+|---|---|
+| 7 a 9 | Capa, agenda e quem é o Filipe |
+| 10 a 14 | **01 Dois jeitos de pensar**: as três tabelas contra um documento, e o dicionário de bolso |
+| 15 a 21 | **02 MQL na prática**: `find`, operadores, array sem JOIN, pipeline de agregação, `$lookup` e update atômico |
+| 22 a 25 | **03 Modelagem**: a regra de ouro, embutir ou referenciar, e o mito do "sem schema" |
+| 26 a 29 | **04 Conclusão**: quando usar cada um, três ideias para levar e por onde começar |
+
+O código usa um componente novo, `.vs` com dois `.cod`, SQL à esquerda e MQL à direita. Dentro do `<pre>`, `<em>` pinta palavra reservada de SQL, `<b>` pinta operador e método do MongoDB, `<i>` pinta string e número, `<u>` pinta comentário. Slides com muito código levam a classe `slide--cod`, que reduz a unidade base.
+
+### O que ficou de fora, e por quê
+
+- **Desafio relâmpago** e **A resposta**, a dupla do `$unwind`: tiradas a pedido do Victor.
+- **Caso real: a engenharia de uma barra de busca**, que eram nove slides com índice invertido, BM25, Atlas Search e os números do experimento: tirados a pedido do Victor. Com isso o bloco 05 virou 04.
+- **Comunidade + trilha até aqui**: já está nos slides 2 a 6.
+- **Get involved** e **How did we do?**: viraram os slides 52 e 53, no fecho compartilhado, junto dos QR que já estavam lá.
 
 ## Transições
 
@@ -126,11 +151,11 @@ Ainda cabe, se você quiser e sobrar tempo: slide de chamada para palestrantes, 
 
 Nada. Todos os marcadores saíram do deck.
 
-Se quiser trazer o dado de horário da sua empresa depois, o lugar natural é o slide **Parar de vender acesso e passar a vender trabalho feito** (slide 22), logo abaixo do exemplo da saudação do Claude.
+Se quiser trazer o dado de horário da sua empresa depois, o lugar natural é o slide **Parar de vender acesso e passar a vender trabalho feito** (slide 45), logo abaixo do exemplo da saudação do Claude.
 
 Os QR codes já estão prontos e não dependem de internet no dia.
 
-## Sorteio (slide 30)
+## Sorteio (slide 54)
 
 A lista de participantes é **colada na mão**. Nada de LinkedIn, nada de servidor: você junta os nomes como quiser, inscrição na porta, papel, planilha, e traz para cá.
 
